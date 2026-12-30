@@ -31,7 +31,7 @@ The results are already in `public/data`, so you don't need to download any sate
 
 This needs [uv](https://docs.astral.sh/uv/). The first run downloads about 6 GB into `cache/`. After that it only fetches what is new. No accounts or keys.
 
-GitHub does this every day and publishes the site ([publish.yml](.github/workflows/publish.yml)). Every push to `main` goes live too.
+GitHub does this every day and publishes the site ([publish.yml](.github/workflows/publish.yml)). If the server for heat or night lights is down, the site keeps its last results for them and updates the rest. Every push to `main` goes live too.
 
 ## Alerts
 

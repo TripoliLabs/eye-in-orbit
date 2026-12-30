@@ -8,9 +8,10 @@ run sentinel2.py &  one=$!
 run fires.py &      two=$!
 run weather.py &    three=$!
 wait $one; wait $two; wait $three
-run heat.py
-run nights.py SNPP
-run nights.py NOAA20 2026
+# These two change slowly. When their server is down we go on with what we have,
+# because an alert about the sea or a fire must not wait for them.
+run heat.py || echo "::warning::heat: the source is down, kept the last pictures"
+{ run nights.py SNPP && run nights.py NOAA20 2026; } || echo "::warning::night lights: the source is down, kept the last pictures"
 run analyse.py
 run export.py
 run alerts.py

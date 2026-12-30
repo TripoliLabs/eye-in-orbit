@@ -16,11 +16,11 @@ from datetime import date
 
 import numpy as np
 import rasterio
-import requests
 from rasterio.enums import Resampling
 from rasterio.vrt import WarpedVRT
 
 from grid import CACHE, CRS, H, LAT0, TRANSFORM, W, disc
+from net import get
 
 os.environ.update(
     GDAL_DISABLE_READDIR_ON_OPEN="EMPTY_DIR",
@@ -48,9 +48,7 @@ def search(first, last):
     }
     found = []
     while True:
-        r = requests.post(API, json=body, timeout=60)
-        r.raise_for_status()
-        page = r.json()
+        page = get(API, json=body, timeout=60).json()
         found += page["features"]
         nxt = [l for l in page.get("links", []) if l["rel"] == "next"]
         if not nxt or not page["features"]:
