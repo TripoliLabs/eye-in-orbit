@@ -64,8 +64,6 @@ main { padding: clamp(2.5rem, 6vw, 5.5rem) var(--gutter); }
 .ask { display: flex; gap: 0.5rem; }
 .ask input { flex: 1; min-width: 0; padding: 0.8em 1.2em; border: 0; border-radius: 99px; background: #fff; color: var(--ink); font: inherit; line-height: 1.2; }
 .trap { position: absolute; width: 1px; height: 1px; padding: 0; border: 0; opacity: 0; pointer-events: none; }
-.alerts [role='status'] { margin-top: 0.7rem; font-size: 0.9em; }
-.alerts .wrong [role='status'] { font-weight: 650; }
 .alerts form p:not([role]) { margin-bottom: 0.9rem; font-weight: 600; }
 .alerts form + p, .alerts p + p { margin-top: 1.4rem; }
 
@@ -75,6 +73,13 @@ main { padding: clamp(2.5rem, 6vw, 5.5rem) var(--gutter); }
 .sharper figcaption, .sharper .small { margin-top: 0.6rem; font-size: 0.9em; color: var(--ink-2); }
 .sharper h2 { font-size: clamp(1.9rem, 1.2rem + 2vw, 3.2rem); line-height: 1.15; }
 .sharper h2 ~ p { margin-top: 1.2rem; max-width: 34em; }
+[role='status'] { margin-top: 0.7rem; font-size: 0.9em; }
+.wrong [role='status'] { font-weight: 650; }
+.sharper form { margin-top: 1.5rem; max-width: 34em; }
+.sharper label { display: block; font-weight: 600; margin-bottom: 0.7rem; }
+.sharper textarea { display: block; width: 100%; margin-top: 0.4rem; padding: 0.8em 1.2em; border: 1px solid var(--ink-2); border-radius: 1.3rem; background: #fff; color: var(--ink); font: inherit; font-weight: 400; line-height: 1.45; resize: vertical; }
+.sharper .ask input { border: 1px solid var(--ink-2); }
+.sharper .go { border: 0; font: inherit; font-weight: 600; line-height: 1.2; cursor: pointer; } .sharper .go:disabled { opacity: 0.6; }
 .sharper .small a { display: inline-block; font-weight: 600; }
 
 /* ---- take it home ---- */

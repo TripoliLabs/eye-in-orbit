@@ -3,8 +3,9 @@ import { $, brand, esc, facts, lang, links, recent, say, switcher, t } from './c
 import { file, load, type Data, type Shape } from './data';
 import { FILES, get, type Pack } from './downloads';
 import { grid, metres } from './geo';
+import { ask, submit } from './form';
 import { listen, signup } from './signup';
-import { MAIL } from './ways';
+import { HELP, MAIL } from './ways';
 
 type Layer = { url: string; box?: number[] };
 interface Look { lon: number; lat: number; km: number; picture?: string; layers?: Layer[]; shapes?: [Shape, string][]; dots?: [number, number, string, string?][] }
@@ -89,7 +90,8 @@ function show(data: Data) {
     ${signup()}
     <section class="sharper" id="sharper"><figure>${look({ lon: 35.842, lat: 34.4585, km: 1.3, picture: clear })}<figcaption>${esc(t.sharper.picture)}</figcaption></figure>
       <div><h2>${esc(t.sharper.title)}</h2><p>${esc(t.sharper.text)}</p>
-        <p><a class="go" href="mailto:${MAIL}?subject=${encodeURIComponent(t.sharper.subject)}">${esc(t.sharper.help)}</a></p>
+        <form><label>${esc(t.sharper.message)}<textarea name="text" rows="3" required maxlength="3000">${esc(t.sharper.hello)}</textarea></label>
+          ${ask(t.sharper.send)}<p role="status">${esc(t.sharper.note)}</p></form>
         <p class="small">${esc(t.sharper.mail)} <a href="mailto:${MAIL}" dir="ltr">${MAIL}</a></p></div></section>
     <section class="data" id="data">
       <div><h2>${esc(t.data.title)}</h2><p>${esc(t.data.text)}</p>
@@ -101,6 +103,7 @@ function show(data: Data) {
       <p dir="ltr">Contains modified Copernicus Sentinel data ${meta.first.slice(0, 4)}–${year}. NASA FIRMS and Black Marble. Landsat, USGS. ERA5, Open-Meteo.</p></footer>`;
   document.body.classList.add('loaded');
   listen();
+  submit(document.querySelector('.sharper form'), HELP, () => t.sharper.sent);
   if (/^#(data|alerts|sharper)$/.test(location.hash)) document.querySelector(location.hash)?.scrollIntoView();
 }
 

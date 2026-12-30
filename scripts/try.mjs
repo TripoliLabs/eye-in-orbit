@@ -130,26 +130,36 @@ for (const [lang, width, height] of [['', 1366, 700], ['ar/', 390, 844]]) {
   const small = await page.evaluate(() => [...document.querySelectorAll('button, a, select, summary')].filter((e) => e.offsetParent && e.getBoundingClientRect().height < 24).map((e) => e.textContent.trim().slice(0, 30)));
   check('everything can be pressed with a thumb', !small.length, small.join(' | '));
 
-  // helping to pay for a sharper picture goes to our inbox
+  // offering to help pay for a sharper picture, with a stand-in for the service
+  let [offer, open] = ['', false];
+  await page.route('**/api/help', (r) => { offer = r.request().postData(); return r.fulfill({ status: open ? 200 : 502, json: open ? { ok: true } : { error: 'failed' }, headers: { 'access-control-allow-origin': '*' } }); });
   await page.goto(`${url}${lang}`);
   await page.waitForSelector('body.loaded .sharper');
-  check('the offer to help opens an email to us', (await page.locator('.sharper a').evaluateAll((all) => all.every((a) => a.href.startsWith('mailto:hello@tripolilabs.com')) && all.length)) === 2);
+  const help = page.locator('.sharper form');
+  await help.locator('input[type=email]').fill('me@example.com');
+  await help.locator('button').click();
+  await page.waitForSelector('.sharper .wrong');
+  check('an offer that did not arrive stays on the page', (await help.locator('textarea').inputValue()).length > 20 && (await help.locator('input[type=email]').inputValue()) === 'me@example.com');
+  open = true;
+  await help.locator('button').click();
+  await help.locator('.ask').waitFor({ state: 'detached' });
+  check('an offer to help is sent with its message', JSON.parse(offer).email === 'me@example.com' && JSON.parse(offer).text.length > 20, offer);
 
   // signing up for alerts, with a stand-in for the service. Skipped until a channel is set in src/ways.ts
   let [got, status, reply] = ['', 429, { error: 'busy' }];
   await page.route('**/api/alerts', (r) => { got = r.request().postData(); return r.fulfill({ status, json: reply, headers: { 'access-control-allow-origin': '*' } }); });
   await page.goto(`${url}${lang}`);
   await page.waitForSelector('body.loaded');
-  if (await page.locator('.ask').count()) {
+  if (await page.locator('.alerts .ask').count()) {
     const said = page.locator('.alerts [role=status]');
     const first = await said.innerText();
-    await page.locator('.ask input').fill('me@example.com');
-    await page.locator('.ask button').click();
+    await page.locator('.alerts .ask input').fill('me@example.com');
+    await page.locator('.alerts .ask button').click();
     await page.waitForSelector('.alerts .wrong');
-    check('signing up says when it did not work', (await said.innerText()) !== first && (await page.locator('.ask input').inputValue()) === 'me@example.com');
+    check('signing up says when it did not work', (await said.innerText()) !== first && (await page.locator('.alerts .ask input').inputValue()) === 'me@example.com');
     [status, reply] = [200, { ok: true }];
-    await page.locator('.ask button').click();
-    await page.waitForSelector('.ask', { state: 'detached' });
+    await page.locator('.alerts .ask button').click();
+    await page.waitForSelector('.alerts .ask', { state: 'detached' });
     check('signing up sends the address and language', JSON.parse(got).email === 'me@example.com' && JSON.parse(got).lang === (lang ? 'ar' : 'en'), got);
     await page.goto(`${url}${lang}?alerts=TOKEN`);
     await page.waitForSelector('body.loaded');
