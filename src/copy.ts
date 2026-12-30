@@ -125,6 +125,12 @@ export const en = {
     done: 'Done. You’ll hear from us when something happens.',
     errors: { address: 'That address doesn’t look right.', busy: 'Too many people signed up just now. Try again in an hour.', old: 'This link has expired. Enter your email again.', failed: 'That didn’t work. Try again in a moment.' } as Record<string, string>,
   },
+  sharper: {
+    title: 'Help us look closer',
+    text: 'In our free pictures, one dot is 10 metres. Other satellites can take a new picture on request, sharp enough to make out cars, from about $200. When the sea turns brown or something burns, we want to order one and publish what it shows.',
+    help: 'Help pay for one', mail: 'You don’t pay anything here. Write to us and we’ll work it out together:', subject: 'A sharper picture of Tripoli',
+    picture: 'The river mouth, as close as our free pictures get',
+  },
   data: {
     title: 'Take the data', these: 'Download these numbers:',
     text: 'All of it is free to use, with no account. Please credit “Eye in orbit, TripoliLabs”. CSV opens in Excel.',
@@ -274,6 +280,12 @@ export const ar: Copy = {
     last: 'خطوة أخيرة: أكّد أنك تريد هذه الرسائل.', confirm: 'نعم، أريد التنبيهات',
     done: 'تمّ. سنراسلك حين يحدث شيء.',
     errors: { address: 'يبدو أن العنوان غير صحيح.', busy: 'اشترك عدد كبير قبل قليل. حاول بعد ساعة.', old: 'انتهت صلاحية هذا الرابط. أدخل بريدك من جديد.', failed: 'لم ينجح الأمر. حاول بعد قليل.' },
+  },
+  sharper: {
+    title: 'ساعدنا لنرى أوضح',
+    text: 'في صورنا المجانية، كل نقطة تساوي 10 أمتار. وهناك أقمار تلتقط صورة جديدة عند الطلب، ترى فيها حتى السيارات، ويبدأ سعرها من نحو 200 دولار. حين يصير البحر بنّيًا أو يشتعل شيء، نريد أن نطلب واحدة وننشر ما تُظهره.',
+    help: 'ساهم في ثمن صورة', mail: 'لن تدفع شيئًا هنا. راسلنا ونرتّب الأمر معًا:', subject: 'صورة أوضح لطرابلس',
+    picture: 'مصبّ النهر، بأقرب ما تسمح به صورنا المجانية',
   },
   data: {
     title: 'خذ البيانات', these: 'تنزيل هذه الأرقام:',

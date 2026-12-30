@@ -69,6 +69,14 @@ main { padding: clamp(2.5rem, 6vw, 5.5rem) var(--gutter); }
 .alerts form p:not([role]) { margin-bottom: 0.9rem; font-weight: 600; }
 .alerts form + p, .alerts p + p { margin-top: 1.4rem; }
 
+/* ---- help pay for a sharper picture ---- */
+.sharper { padding: clamp(3rem, 6vw, 5.5rem) var(--gutter); display: grid; grid-template-columns: minmax(0, 5fr) minmax(0, 7fr); gap: 2rem clamp(1.25rem, 5vw, 5rem); align-items: center; }
+.sharper figure { margin: 0; } .sharper .look { aspect-ratio: 4 / 3; }
+.sharper figcaption, .sharper .small { margin-top: 0.6rem; font-size: 0.9em; color: var(--ink-2); }
+.sharper h2 { font-size: clamp(1.9rem, 1.2rem + 2vw, 3.2rem); line-height: 1.15; }
+.sharper h2 ~ p { margin-top: 1.2rem; max-width: 34em; }
+.sharper .small a { display: inline-block; font-weight: 600; }
+
 /* ---- take it home ---- */
 .data { background: var(--ink); color: #fff; padding: clamp(3rem, 6vw, 5.5rem) var(--gutter); display: grid; grid-template-columns: minmax(0, 5fr) minmax(0, 7fr); gap: 2.5rem clamp(1.25rem, 2.2vw, 2.25rem); align-items: start; }
 .data h2 { font-size: clamp(1.9rem, 1.2rem + 2vw, 3.2rem); line-height: 1.15; }
@@ -95,7 +103,7 @@ footer { padding: 1.6rem var(--gutter); display: flex; flex-wrap: wrap; justify-
   .night .look > span { width: 230% !important; }
   .parts li, .parts :is(.sea, .night) { grid-column: span 6; }
   .parts .sea, .parts .night { grid-column: span 12; }
-  .data, .lately, .alerts { grid-template-columns: minmax(0, 1fr); }
+  .data, .lately, .alerts, .sharper { grid-template-columns: minmax(0, 1fr); }
 }
 @media (max-width: 600px) {
   .ask { flex-wrap: wrap; } .ask input { flex-basis: 100%; }

@@ -130,6 +130,11 @@ for (const [lang, width, height] of [['', 1366, 700], ['ar/', 390, 844]]) {
   const small = await page.evaluate(() => [...document.querySelectorAll('button, a, select, summary')].filter((e) => e.offsetParent && e.getBoundingClientRect().height < 24).map((e) => e.textContent.trim().slice(0, 30)));
   check('everything can be pressed with a thumb', !small.length, small.join(' | '));
 
+  // helping to pay for a sharper picture goes to our inbox
+  await page.goto(`${url}${lang}`);
+  await page.waitForSelector('body.loaded .sharper');
+  check('the offer to help opens an email to us', (await page.locator('.sharper a').evaluateAll((all) => all.every((a) => a.href.startsWith('mailto:hello@tripolilabs.com')) && all.length)) === 2);
+
   // signing up for alerts, with a stand-in for the service. Skipped until a channel is set in src/ways.ts
   let [got, status, reply] = ['', 429, { error: 'busy' }];
   await page.route('**/api/alerts', (r) => { got = r.request().postData(); return r.fulfill({ status, json: reply, headers: { 'access-control-allow-origin': '*' } }); });

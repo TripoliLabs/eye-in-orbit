@@ -4,6 +4,7 @@ import { file, load, type Data, type Shape } from './data';
 import { FILES, get, type Pack } from './downloads';
 import { grid, metres } from './geo';
 import { listen, signup } from './signup';
+import { MAIL } from './ways';
 
 type Layer = { url: string; box?: number[] };
 interface Look { lon: number; lat: number; km: number; picture?: string; layers?: Layer[]; shapes?: [Shape, string][]; dots?: [number, number, string, string?][] }
@@ -86,6 +87,10 @@ function show(data: Data) {
       <section class="lately"><h2>${esc(t.home.lately)}</h2>${list.length ? `<ul>${list.map(([d, id, what]) => `<li><time datetime="${d}">${esc(recent(d))}</time><a href="${links.map}#${id}">${esc(what)}</a></li>`).join('')}</ul>` : `<p>${esc(t.home.quiet)}</p>`}</section>
     </main>
     ${signup()}
+    <section class="sharper" id="sharper"><figure>${look({ lon: 35.842, lat: 34.4585, km: 1.3, picture: clear })}<figcaption>${esc(t.sharper.picture)}</figcaption></figure>
+      <div><h2>${esc(t.sharper.title)}</h2><p>${esc(t.sharper.text)}</p>
+        <p><a class="go" href="mailto:${MAIL}?subject=${encodeURIComponent(t.sharper.subject)}">${esc(t.sharper.help)}</a></p>
+        <p class="small">${esc(t.sharper.mail)} <a href="mailto:${MAIL}" dir="ltr">${MAIL}</a></p></div></section>
     <section class="data" id="data">
       <div><h2>${esc(t.data.title)}</h2><p>${esc(t.data.text)}</p>
         <p><a class="go" href="${file('download/eye-in-orbit.zip')}" download>${esc(t.data.all)}</a> <span class="size">${esc(t.data.size(data.downloads.zip_kb))}</span></p>
@@ -96,7 +101,7 @@ function show(data: Data) {
       <p dir="ltr">Contains modified Copernicus Sentinel data ${meta.first.slice(0, 4)}–${year}. NASA FIRMS and Black Marble. Landsat, USGS. ERA5, Open-Meteo.</p></footer>`;
   document.body.classList.add('loaded');
   listen();
-  if (/^#(data|alerts)$/.test(location.hash)) document.querySelector(location.hash)?.scrollIntoView();
+  if (/^#(data|alerts|sharper)$/.test(location.hash)) document.querySelector(location.hash)?.scrollIntoView();
 }
 
 document.title = `${t.title} | ${t.about}`;
