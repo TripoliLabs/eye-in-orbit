@@ -14,6 +14,11 @@ const check = (what, ok, saw = '') => { if (!ok) bad++; console.log(ok ? 'ok  ' 
 for (const [lang, width, height] of [['', 1366, 700], ['ar/', 390, 844]]) {
   const page = await browser.newPage({ viewport: { width, height }, reducedMotion: 'reduce' });
   page.setDefaultTimeout(5000);
+  // pictures take longer over the internet than from this computer
+  let loading = 0;
+  page.on('request', () => loading++);
+  for (const end of ['requestfinished', 'requestfailed']) page.on(end, () => loading--);
+  const settle = async (ms) => { await page.waitForTimeout(ms); for (let i = 0; loading > 0 && i < 100; i++) await page.waitForTimeout(50); await page.waitForTimeout(50); };
   page.on('pageerror', (e) => check(`no crash: ${e.message}`, false));
   await page.goto(`${url}${lang}map/`);
   await page.waitForSelector('body.loaded #map.ready');
@@ -35,16 +40,16 @@ for (const [lang, width, height] of [['', 1366, 700], ['ar/', 390, 844]]) {
   const bars = await page.locator('.bars').boundingBox();
   const [a0, b0] = [await tag(0), await tag(1)];
   await page.mouse.click(bars.x + bars.width * 0.97, bars.y + 15);
-  await page.waitForTimeout(500);
+  await settle(500);
   check('pressing near the end changes only the second picture', (await tag(0)) === a0 && (await tag(1)) !== b0, `${b0} -> ${await tag(1)}`);
   await page.keyboard.press('ArrowLeft');
-  await page.waitForTimeout(300);
+  await settle(300);
   check('arrow keys step through the pictures', (await pic(1)) !== undefined);
 
   // moving and zooming the map
   const before = await world();
   await page.locator('[data-moment=smoke]').click();
-  await page.waitForTimeout(400);
+  await settle(400);
   const map = await page.locator('#map').boundingBox();
   check('a starting point moves the map', (await world()) !== before && (await pic(1)).includes('2022-09-22'), await pic(1));
   const near = await world();
@@ -52,14 +57,14 @@ for (const [lang, width, height] of [['', 1366, 700], ['ar/', 390, 844]]) {
   await page.mouse.down();
   await page.mouse.move(map.x + map.width * 0.7 - 50, map.y + map.height * 0.4 + 40, { steps: 5 });
   await page.mouse.up();
-  await page.waitForTimeout(100);
+  await settle(100);
   check('dragging moves the map', (await world()) !== near);
   check('dragging does not open the card', await page.locator('#card').isHidden());
   await page.locator('[data-zoom=home]').click();
-  await page.waitForTimeout(200);
+  await settle(200);
 
   // what we know about a place, on land and at sea
-  const press = async (x, y) => { const m = await page.locator('#map').boundingBox(); await page.mouse.click(m.x + m.width * x, m.y + m.height * y); await page.waitForTimeout(200); };
+  const press = async (x, y) => { const m = await page.locator('#map').boundingBox(); await page.mouse.click(m.x + m.width * x, m.y + m.height * y); await settle(200); };
   await press(0.75, 0.5);
   check('a press on land opens the card', /%/.test(await page.locator('#card').innerText()));
   const link = await page.locator('#card a').getAttribute('href');
@@ -71,14 +76,14 @@ for (const [lang, width, height] of [['', 1366, 700], ['ar/', 390, 844]]) {
 
   // every chapter
   await page.locator('#tab-sea').click();
-  await page.waitForTimeout(400);
+  await settle(400);
   const said = await page.locator('#today').innerText();
   const outlined = await page.locator('.shapes path').count();
   check('the sea shows the picture of that day', (await page.locator('.picture:visible').count()) === 1 && (await page.locator('.picture:visible').getAttribute('src')).includes('2026-12-30') || said.includes('2026') === false);
   check('the sea opens on the biggest brown day, with outlines', outlined === 2, said);
   await page.locator('[data-pick=sea]').nth(40).focus();
   await page.keyboard.press('Enter');
-  await page.waitForTimeout(400);
+  await settle(400);
   check('a bar opens its day', (await page.locator('#today').innerText()) !== said, await page.locator('#today').innerText());
   await page.locator('#tab-fires').click();
   const dots = await page.locator('.pin.fire').count();
@@ -89,16 +94,16 @@ for (const [lang, width, height] of [['', 1366, 700], ['ar/', 390, 844]]) {
   await page.locator('[data-small]').check();
   check('small fires appear', (await page.locator('.pin.flame').count()) > 0);
   await page.locator('#tab-night').click();
-  await page.waitForTimeout(400);
+  await settle(400);
   await page.locator('[data-night="1"]').selectOption('2024');
-  await page.waitForTimeout(400);
+  await settle(400);
   check('night lights change year', (await page.evaluate(() => document.querySelectorAll('.side')[1].querySelector('.veil').src)).includes('2024'));
   await page.locator('#tab-land').click();
   const shapes = await page.locator('.shapes path').count();
   await page.locator('[data-land=gained]').check();
   check('new green can be added', (await page.locator('.shapes path').count()) === shapes + 1);
   await page.locator('#tab-heat').click();
-  await page.waitForTimeout(300);
+  await settle(300);
   check('heat covers the map', (await page.locator('.veil:visible').count()) === 1);
   check('only one picture is on top', (await page.locator('.picture:visible').count()) === 1);
   await page.locator('#tab-air').click();

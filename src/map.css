@@ -203,4 +203,3 @@ details summary { cursor: pointer; padding: 0.35rem 0; }
   #app { grid-template-columns: 29rem minmax(0, 1fr); }
 }
 
-@media (max-width: 360px) { header nav { gap: 0.8rem; font-size: 0.85rem; } header .name { font-size: 1.05rem; } }
