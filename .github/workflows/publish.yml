@@ -1,0 +1,80 @@
+# Once a day: fetch new pictures, work everything out again, publish the site.
+# A push to main does the same, so the site never goes back to older data.
+name: Update and publish
+on:
+  schedule:
+    - cron: '20 14 * * *' # the morning pictures are usually out by then
+  push:
+    branches: [main]
+    paths-ignore: ['**.md', LICENSE]
+  workflow_dispatch:
+permissions:
+  contents: read
+concurrency: publish
+jobs:
+  update:
+    runs-on: ubuntu-latest
+    timeout-minutes: 300 # the very first run downloads ten years
+    permissions:
+      contents: write
+    outputs:
+      publish: ${{ steps.decide.outputs.publish }}
+    steps:
+      - uses: actions/checkout@v7.0.1
+      - uses: astral-sh/setup-uv@v10.4.2
+      - uses: pnpm/action-setup@v6.1.1
+      - uses: actions/setup-node@v7.2.0
+        with: { node-version: 24, cache: pnpm }
+      - id: week
+        run: echo "week=$(date +%G-%V)" >> "$GITHUB_OUTPUT"
+      # About 6 GB of pictures. Saved once a week: GitHub keeps 10 GB per project.
+      - id: sky
+        uses: actions/cache/restore@v6.1.0
+        with:
+          path: cache
+          key: sky-${{ steps.week.outputs.week }}
+          restore-keys: sky-
+      - id: update
+        continue-on-error: true
+        run: ./scripts/update.sh
+      - if: steps.update.outcome == 'success' && steps.sky.outputs.cache-hit != 'true'
+        uses: actions/cache/save@v6.1.0
+        with:
+          path: cache
+          key: sky-${{ steps.week.outputs.week }}
+      # If a source is down, the daily run leaves the site as it is. A push still
+      # publishes, with the last results saved in the repository.
+      - id: decide
+        run: |
+          if [ "${{ steps.update.outcome }}" = success ] || [ "${{ github.event_name }}" = push ]; then
+            echo "publish=yes" >> "$GITHUB_OUTPUT"
+          fi
+          if [ "${{ steps.update.outcome }}" != success ]; then
+            git checkout -- public/data && git clean -fdq public/data
+          fi
+      - run: pnpm install --frozen-lockfile && pnpm build
+      - uses: actions/upload-pages-artifact@v5.0.1
+        with: { path: dist }
+      # The results are saved here once a week. It also keeps GitHub from switching
+      # off the daily run, which it does after 60 days without a commit.
+      - if: steps.update.outcome == 'success' && steps.sky.outputs.cache-hit != 'true'
+        run: |
+          git config user.name 'github-actions[bot]'
+          git config user.email '41898282+github-actions[bot]@users.noreply.github.com'
+          git add public/data
+          git diff --cached --quiet || (git commit -qm "Results of $(date +%F)" && git pull -q --rebase && git push -q)
+      - if: steps.update.outcome != 'success'
+        run: echo "::error::The update failed. See the step above." && exit 1
+  publish:
+    needs: update
+    if: ${{ !cancelled() && needs.update.outputs.publish == 'yes' }}
+    runs-on: ubuntu-latest
+    permissions:
+      pages: write
+      id-token: write
+    environment:
+      name: github-pages
+      url: ${{ steps.pages.outputs.page_url }}
+    steps:
+      - id: pages
+        uses: actions/deploy-pages@v5.0.1

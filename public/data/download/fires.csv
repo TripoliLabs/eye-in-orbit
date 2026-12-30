@@ -1,0 +1,937 @@
+﻿date,time_utc,latitude,longitude,power_mw,at_night,area,satellite,wind_kmh,wind_from
+2012-02-04,23:34,34.46565,35.89323,1.5,yes,Deir Ammar power plant,Suomi NPP,12,107
+2012-02-20,23:34,34.45055,35.84993,0.5,yes,by the sea highway,Suomi NPP,15,82
+2012-03-08,23:15,34.46605,35.89263,0.8,yes,Deir Ammar power plant,Suomi NPP,8,16
+2012-03-09,22:56,34.46621,35.89317,0.6,yes,Deir Ammar power plant,Suomi NPP,8,34
+2012-03-09,22:56,34.45053,35.84988,0.4,yes,by the sea highway,Suomi NPP,8,34
+2012-04-08,23:34,34.46542,35.89417,0.7,yes,Deir Ammar power plant,Suomi NPP,10,117
+2012-04-18,00:05,34.46333,35.89378,0.5,yes,Deir Ammar power plant,Suomi NPP,13,87
+2012-04-18,23:46,34.45197,35.84904,1.6,yes,by the sea highway,Suomi NPP,36,220
+2012-04-21,22:50,34.453,35.84112,0.3,yes,landfill,Suomi NPP,0,135
+2012-04-26,22:56,34.45031,35.84199,0.4,yes,elsewhere,Suomi NPP,2,98
+2012-04-26,22:56,34.45325,35.83932,0.8,yes,landfill,Suomi NPP,2,98
+2012-05-08,00:30,34.45198,35.85185,1.5,yes,by the sea highway,Suomi NPP,2,143
+2012-05-10,23:34,34.45425,35.84753,1.0,yes,by the sea highway,Suomi NPP,9,212
+2012-05-16,23:21,34.45279,35.84208,0.3,yes,landfill,Suomi NPP,6,126
+2012-05-17,23:02,34.45081,35.83836,0.5,yes,elsewhere,Suomi NPP,11,117
+2012-05-20,23:46,34.45297,35.84402,0.3,yes,by the sea highway,Suomi NPP,20,216
+2012-05-28,22:56,34.45124,35.84215,0.3,yes,elsewhere,Suomi NPP,10,65
+2012-06-06,23:27,34.45144,35.83991,0.4,yes,landfill,Suomi NPP,19,207
+2012-06-07,23:08,34.45131,35.83846,0.4,yes,landfill,Suomi NPP,12,234
+2012-06-26,23:52,34.45061,35.83881,0.8,yes,elsewhere,Suomi NPP,17,222
+2012-07-09,23:08,34.45126,35.83787,1.9,yes,landfill,Suomi NPP,7,237
+2012-07-12,23:52,34.45019,35.84121,1.1,yes,elsewhere,Suomi NPP,4,165
+2012-07-18,23:39,34.4535,35.84532,1.6,yes,by the sea highway,Suomi NPP,8,55
+2012-07-24,23:27,34.46434,35.89618,2.6,yes,Deir Ammar power plant,Suomi NPP,13,188
+2012-08-08,00:04,34.45179,35.84636,2.1,yes,by the sea highway,Suomi NPP,12,206
+2012-08-09,23:27,34.46478,35.89493,1.7,yes,Deir Ammar power plant,Suomi NPP,16,208
+2012-08-09,23:27,34.45182,35.84834,1.0,yes,by the sea highway,Suomi NPP,16,208
+2012-08-15,23:14,34.45262,35.84069,1.4,yes,landfill,Suomi NPP,20,207
+2012-08-16,22:55,34.4533,35.84194,1.9,yes,landfill,Suomi NPP,13,206
+2012-08-28,22:30,34.45181,35.84654,1.1,yes,by the sea highway,Suomi NPP,17,223
+2012-08-29,23:52,34.45118,35.84651,3.4,yes,by the sea highway,Suomi NPP,21,215
+2012-08-30,23:33,34.4521,35.84201,1.3,yes,landfill,Suomi NPP,24,207
+2012-08-31,23:14,34.45286,35.84569,2.5,yes,by the sea highway,Suomi NPP,12,236
+2012-08-31,23:14,34.40858,35.81614,2.1,yes,elsewhere,Suomi NPP,12,236
+2012-09-01,10:33,34.39784,35.86819,3.7,no,elsewhere,Suomi NPP,14,264
+2012-09-05,23:20,34.45228,35.84435,1.6,yes,by the sea highway,Suomi NPP,9,187
+2012-09-05,23:20,34.45166,35.84854,1.6,yes,by the sea highway,Suomi NPP,9,187
+2012-09-05,23:20,34.46521,35.89481,2.1,yes,Deir Ammar power plant,Suomi NPP,9,187
+2012-09-08,10:02,34.44197,35.83924,7.6,no,elsewhere,Suomi NPP,20,248
+2012-09-08,10:02,34.441,35.83594,5.2,no,elsewhere,Suomi NPP,20,248
+2012-09-10,23:26,34.45225,35.83984,1.4,yes,landfill,Suomi NPP,11,228
+2012-09-20,23:39,34.45084,35.84081,1.4,yes,elsewhere,Suomi NPP,8,215
+2012-09-21,23:20,34.44362,35.87867,1.4,yes,elsewhere,Suomi NPP,9,192
+2012-09-25,00:04,34.45236,35.84645,0.6,yes,by the sea highway,Suomi NPP,2,315
+2012-09-25,00:04,34.45152,35.84983,0.6,yes,by the sea highway,Suomi NPP,2,315
+2012-09-25,23:45,34.45068,35.84054,1.1,yes,elsewhere,Suomi NPP,4,270
+2012-09-30,00:10,34.45173,35.84159,0.6,yes,landfill,Suomi NPP,8,34
+2012-10-08,23:01,34.45256,35.8417,1.0,yes,landfill,Suomi NPP,19,234
+2012-10-14,22:48,34.45486,35.85497,1.9,yes,elsewhere,Suomi NPP,6,11
+2012-10-16,00:10,34.45056,35.83954,0.5,yes,elsewhere,Suomi NPP,7,30
+2012-11-19,23:14,34.4528,35.84638,0.9,yes,by the sea highway,Suomi NPP,6,112
+2012-12-29,00:23,34.45274,35.85052,0.9,yes,by the sea highway,Suomi NPP,9,106
+2012-12-29,00:23,34.45299,35.85003,1.3,yes,by the sea highway,Suomi NPP,9,106
+2012-12-29,22:23,34.45033,35.84088,0.9,yes,elsewhere,Suomi NPP,6,79
+2013-03-05,23:27,34.46364,35.89582,0.8,yes,Deir Ammar power plant,Suomi NPP,16,13
+2013-04-17,23:22,34.45124,35.84192,0.4,yes,elsewhere,Suomi NPP,22,208
+2013-04-21,00:05,34.44822,35.85062,0.4,yes,by the sea highway,Suomi NPP,24,204
+2013-04-27,23:34,34.45162,35.84051,0.5,yes,landfill,Suomi NPP,18,99
+2013-05-07,00:06,34.45084,35.8474,0.6,yes,by the sea highway,Suomi NPP,3,56
+2013-05-07,00:06,34.45257,35.84038,0.4,yes,landfill,Suomi NPP,3,56
+2013-05-13,23:34,34.45334,35.83903,0.4,yes,landfill,Suomi NPP,12,206
+2013-05-15,22:57,34.46532,35.89486,0.9,yes,Deir Ammar power plant,Suomi NPP,15,218
+2013-05-30,23:16,34.45141,35.84137,0.7,yes,landfill,Suomi NPP,20,216
+2013-06-01,10:16,34.44801,35.82816,4.9,no,elsewhere,Suomi NPP,22,241
+2013-06-04,11:00,34.44949,35.84499,1.2,no,by the sea highway,Suomi NPP,26,244
+2013-06-09,23:28,34.45343,35.84068,0.2,yes,landfill,Suomi NPP,20,200
+2013-06-17,10:16,34.41313,35.86593,3.6,no,elsewhere,Suomi NPP,21,243
+2013-06-17,22:38,34.44742,35.84864,0.6,yes,elsewhere,Suomi NPP,16,197
+2013-06-17,22:38,34.44967,35.84754,0.5,yes,by the sea highway,Suomi NPP,16,197
+2013-06-26,10:47,34.39428,35.85091,3.1,no,elsewhere,Suomi NPP,18,244
+2013-06-28,10:10,34.40435,35.82672,7.3,no,elsewhere,Suomi NPP,23,239
+2013-07-16,23:34,34.45095,35.84126,1.3,yes,elsewhere,Suomi NPP,18,229
+2013-07-17,23:15,34.39804,35.80238,1.1,yes,elsewhere,Suomi NPP,22,224
+2013-07-17,23:15,34.39868,35.79778,1.1,yes,elsewhere,Suomi NPP,22,224
+2013-07-22,11:00,34.42747,35.86999,6.4,no,elsewhere,Suomi NPP,29,236
+2013-07-22,11:00,34.42854,35.86943,5.2,no,elsewhere,Suomi NPP,29,236
+2013-07-22,11:00,34.44176,35.87911,3.0,no,elsewhere,Suomi NPP,29,236
+2013-07-22,23:22,34.45253,35.83929,1.3,yes,landfill,Suomi NPP,19,210
+2013-08-03,22:57,34.45039,35.84664,2.1,yes,by the sea highway,Suomi NPP,21,213
+2013-08-06,23:41,34.4527,35.84039,1.7,yes,landfill,Suomi NPP,14,212
+2013-08-06,23:41,34.4532,35.83894,1.4,yes,landfill,Suomi NPP,14,212
+2013-08-10,10:04,34.45314,35.83799,6.1,no,landfill,Suomi NPP,22,243
+2013-08-14,22:51,34.4476,35.85057,2.3,yes,elsewhere,Suomi NPP,5,324
+2013-08-18,10:54,34.44028,35.89487,8.1,no,elsewhere,Suomi NPP,26,238
+2013-08-19,22:57,34.44797,35.84763,2.2,yes,by the sea highway,Suomi NPP,12,225
+2013-08-19,22:57,34.45227,35.84822,1.8,yes,by the sea highway,Suomi NPP,12,225
+2013-08-22,11:20,34.45135,35.8455,1.1,no,by the sea highway,Suomi NPP,22,241
+2013-08-23,11:01,34.44613,35.84618,2.7,no,elsewhere,Suomi NPP,25,239
+2013-08-23,11:01,34.44593,35.84593,1.5,no,elsewhere,Suomi NPP,25,239
+2013-08-24,23:04,34.45004,35.85048,1.5,yes,by the sea highway,Suomi NPP,19,214
+2013-08-29,23:10,34.45284,35.84246,1.8,yes,landfill,Suomi NPP,14,217
+2013-08-31,10:11,34.44874,35.84715,4.2,no,by the sea highway,Suomi NPP,20,251
+2013-09-03,10:55,34.39016,35.84723,10.4,no,elsewhere,Suomi NPP,13,265
+2013-09-03,23:16,34.46593,35.89552,2.5,yes,Deir Ammar power plant,Suomi NPP,11,230
+2013-09-08,11:01,34.40755,35.83849,1.7,no,elsewhere,Suomi NPP,16,260
+2013-09-11,22:26,34.44807,35.84689,1.1,yes,by the sea highway,Suomi NPP,7,13
+2013-09-16,22:33,34.44896,35.84872,1.4,yes,by the sea highway,Suomi NPP,24,218
+2013-09-17,23:54,34.4502,35.84729,1.1,yes,by the sea highway,Suomi NPP,26,213
+2013-09-17,23:54,34.44743,35.84843,0.6,yes,elsewhere,Suomi NPP,26,213
+2013-09-26,22:45,34.44941,35.84618,1.0,yes,by the sea highway,Suomi NPP,6,4
+2013-10-07,22:39,34.44947,35.84845,0.7,yes,by the sea highway,Suomi NPP,17,33
+2013-10-08,22:20,34.44941,35.84765,2.8,yes,by the sea highway,Suomi NPP,18,53
+2013-10-08,22:20,34.45042,35.84304,3.1,yes,elsewhere,Suomi NPP,18,53
+2013-10-16,10:49,34.4523,35.84822,3.5,no,by the sea highway,Suomi NPP,11,326
+2013-11-01,23:11,34.44808,35.84536,1.2,yes,elsewhere,Suomi NPP,9,81
+2013-11-05,23:36,34.44924,35.84575,0.7,yes,by the sea highway,Suomi NPP,9,153
+2013-11-06,23:17,34.44986,35.84527,1.1,yes,by the sea highway,Suomi NPP,1,162
+2013-11-08,22:39,34.44953,35.84531,0.5,yes,by the sea highway,Suomi NPP,5,86
+2013-11-09,00:20,34.45383,35.84172,0.7,yes,landfill,Suomi NPP,6,100
+2013-11-14,22:27,34.44893,35.84561,1.1,yes,by the sea highway,Suomi NPP,3,30
+2013-11-21,23:36,34.46352,35.89418,0.8,yes,Deir Ammar power plant,Suomi NPP,8,198
+2013-11-22,23:17,34.46441,35.89492,0.7,yes,Deir Ammar power plant,Suomi NPP,9,108
+2013-11-22,23:17,34.4501,35.84566,0.3,yes,by the sea highway,Suomi NPP,9,108
+2013-11-29,22:46,34.45261,35.84726,0.3,yes,by the sea highway,Suomi NPP,23,223
+2013-11-29,22:46,34.4477,35.84895,0.6,yes,by the sea highway,Suomi NPP,23,223
+2013-11-29,22:46,34.44741,35.8468,0.3,yes,elsewhere,Suomi NPP,23,223
+2013-12-17,23:49,34.46506,35.89255,2.3,yes,Deir Ammar power plant,Suomi NPP,12,81
+2013-12-18,23:31,34.46534,35.8941,2.0,yes,Deir Ammar power plant,Suomi NPP,7,118
+2013-12-19,23:12,34.46627,35.89523,1.0,yes,Deir Ammar power plant,Suomi NPP,7,127
+2014-03-01,00:22,34.45054,35.84998,0.7,yes,by the sea highway,Suomi NPP,5,25
+2014-03-26,22:55,34.46405,35.89505,1.5,yes,Deir Ammar power plant,Suomi NPP,8,221
+2014-03-28,23:58,34.4658,35.89435,0.9,yes,Deir Ammar power plant,Suomi NPP,8,124
+2014-04-05,23:08,34.44804,35.84764,0.3,yes,by the sea highway,Suomi NPP,11,65
+2014-05-09,22:31,34.45232,35.84805,0.8,yes,by the sea highway,Suomi NPP,4,166
+2014-05-21,23:47,34.45156,35.84216,0.4,yes,elsewhere,Suomi NPP,3,69
+2014-05-21,23:47,34.46431,35.89395,1.4,yes,Deir Ammar power plant,Suomi NPP,3,69
+2014-05-27,23:35,34.46618,35.89375,1.2,yes,Deir Ammar power plant,Suomi NPP,7,79
+2014-06-01,23:41,34.4516,35.84243,0.9,yes,elsewhere,Suomi NPP,27,212
+2014-06-01,23:41,34.46397,35.89268,1.3,yes,Deir Ammar power plant,Suomi NPP,27,212
+2014-06-02,23:22,34.46559,35.89357,1.2,yes,Deir Ammar power plant,Suomi NPP,25,211
+2014-06-02,23:22,34.45191,35.84022,0.6,yes,landfill,Suomi NPP,25,211
+2014-06-05,22:26,34.45268,35.8467,1.1,yes,by the sea highway,Suomi NPP,23,226
+2014-06-06,00:06,34.44959,35.84015,0.7,yes,elsewhere,Suomi NPP,21,216
+2014-06-06,23:47,34.45031,35.84907,1.2,yes,by the sea highway,Suomi NPP,24,207
+2014-06-07,23:29,34.45165,35.8396,0.4,yes,landfill,Suomi NPP,9,223
+2014-06-08,10:48,34.44776,35.84306,4.0,no,elsewhere,Suomi NPP,11,284
+2014-06-10,10:10,34.41091,35.86086,2.8,no,elsewhere,Suomi NPP,14,268
+2014-06-11,00:12,34.45057,35.84858,0.5,yes,by the sea highway,Suomi NPP,21,210
+2014-06-18,23:23,34.45198,35.84233,0.6,yes,landfill,Suomi NPP,14,192
+2014-06-21,00:25,34.44994,35.84841,0.7,yes,by the sea highway,Suomi NPP,27,228
+2014-06-29,10:55,34.39761,35.80724,3.2,no,elsewhere,Suomi NPP,20,236
+2014-07-08,23:48,34.45309,35.84781,1.0,yes,by the sea highway,Suomi NPP,14,199
+2014-07-09,23:29,34.4651,35.89608,1.2,yes,Deir Ammar power plant,Suomi NPP,16,217
+2014-07-15,23:17,34.46444,35.89454,2.6,yes,Deir Ammar power plant,Suomi NPP,23,215
+2014-07-19,09:40,34.45171,35.85627,8.0,no,elsewhere,Suomi NPP,28,241
+2014-07-24,00:07,34.44777,35.84642,1.5,yes,elsewhere,Suomi NPP,17,214
+2014-07-24,00:07,34.45023,35.84814,1.9,yes,by the sea highway,Suomi NPP,17,214
+2014-07-27,10:30,34.4518,35.85128,15.5,no,by the sea highway,Suomi NPP,25,237
+2014-07-27,10:30,34.44828,35.85225,15.5,no,elsewhere,Suomi NPP,25,237
+2014-08-04,00:01,34.45144,35.8427,2.4,yes,elsewhere,Suomi NPP,22,212
+2014-08-05,11:02,34.4637,35.89867,4.0,no,Deir Ammar power plant,Suomi NPP,32,231
+2014-08-05,11:02,34.45997,35.8991,4.6,no,Deir Ammar power plant,Suomi NPP,32,231
+2014-08-09,09:46,34.44905,35.8275,15.9,no,elsewhere,Suomi NPP,24,240
+2014-08-09,09:46,34.44731,35.82145,15.9,no,elsewhere,Suomi NPP,24,240
+2014-08-09,11:27,34.44989,35.82619,17.5,no,elsewhere,Suomi NPP,23,248
+2014-08-09,11:27,34.44591,35.82555,9.3,no,elsewhere,Suomi NPP,23,248
+2014-08-09,11:27,34.4512,35.82516,9.3,no,elsewhere,Suomi NPP,23,248
+2014-08-09,11:27,34.44964,35.82237,13.3,no,elsewhere,Suomi NPP,23,248
+2014-08-09,23:48,34.45016,35.84613,1.5,yes,by the sea highway,Suomi NPP,18,208
+2014-08-11,23:11,34.4497,35.84853,2.0,yes,by the sea highway,Suomi NPP,13,210
+2014-08-14,23:55,34.44979,35.84586,1.8,yes,by the sea highway,Suomi NPP,5,225
+2014-08-16,23:17,34.45073,35.84196,1.5,yes,elsewhere,Suomi NPP,16,210
+2014-08-20,00:01,34.45117,35.84896,3.2,yes,by the sea highway,Suomi NPP,12,234
+2014-08-20,23:43,34.45019,35.84779,2.4,yes,by the sea highway,Suomi NPP,2,207
+2014-09-08,22:46,34.4476,35.84607,2.0,yes,elsewhere,Suomi NPP,15,211
+2014-09-08,22:47,34.45142,35.84543,1.5,yes,by the sea highway,Suomi NPP,15,211
+2014-09-11,23:31,34.45123,35.84768,1.3,yes,by the sea highway,Suomi NPP,6,230
+2014-09-12,23:12,34.44857,35.84925,2.6,yes,by the sea highway,Suomi NPP,6,227
+2014-09-12,23:12,34.45269,35.83773,2.2,yes,landfill,Suomi NPP,6,227
+2014-09-12,23:12,34.45137,35.84978,1.4,yes,by the sea highway,Suomi NPP,6,227
+2014-09-16,23:37,34.46384,35.89268,1.6,yes,Deir Ammar power plant,Suomi NPP,18,208
+2014-09-17,23:18,34.44976,35.84877,0.8,yes,by the sea highway,Suomi NPP,7,227
+2014-09-22,23:24,34.45074,35.84076,0.9,yes,elsewhere,Suomi NPP,13,209
+2014-09-28,23:12,34.44926,35.84516,2.9,yes,by the sea highway,Suomi NPP,25,217
+2014-10-06,00:21,34.45132,35.84786,0.7,yes,by the sea highway,Suomi NPP,1,342
+2014-10-06,00:21,34.45158,35.84534,1.2,yes,by the sea highway,Suomi NPP,1,342
+2014-10-14,23:12,34.45088,35.84035,0.6,yes,elsewhere,Suomi NPP,11,208
+2014-10-15,22:53,34.44839,35.84587,0.3,yes,by the sea highway,Suomi NPP,14,255
+2014-10-21,22:41,34.44896,35.8449,0.9,yes,by the sea highway,Suomi NPP,2,79
+2014-10-27,00:27,34.45085,35.84075,0.6,yes,elsewhere,Suomi NPP,5,106
+2014-10-28,00:08,34.45024,35.8423,0.6,yes,elsewhere,Suomi NPP,2,315
+2014-10-28,23:50,34.46567,35.89327,1.6,yes,Deir Ammar power plant,Suomi NPP,6,184
+2014-11-08,00:02,34.46275,35.89582,0.6,yes,Deir Ammar power plant,Suomi NPP,9,122
+2014-11-08,00:02,34.46548,35.89356,1.2,yes,Deir Ammar power plant,Suomi NPP,9,122
+2014-11-09,23:24,34.4642,35.89525,1.8,yes,Deir Ammar power plant,Suomi NPP,10,108
+2014-11-10,23:06,34.46481,35.89502,0.7,yes,Deir Ammar power plant,Suomi NPP,9,107
+2014-11-13,23:49,34.44779,35.84993,0.6,yes,by the sea highway,Suomi NPP,5,150
+2014-11-19,23:37,34.45063,35.84977,0.3,yes,by the sea highway,Suomi NPP,8,82
+2014-12-15,23:49,34.44813,35.84847,1.1,yes,by the sea highway,Suomi NPP,5,36
+2015-01-29,23:04,34.46472,35.89268,1.3,yes,Deir Ammar power plant,Suomi NPP,11,194
+2015-01-29,23:04,34.44977,35.84968,0.8,yes,by the sea highway,Suomi NPP,11,194
+2015-02-02,23:29,34.45023,35.84965,0.2,yes,by the sea highway,Suomi NPP,13,207
+2015-02-06,00:12,34.46394,35.8945,0.7,yes,Deir Ammar power plant,Suomi NPP,14,90
+2015-02-07,23:35,34.46386,35.8959,0.8,yes,Deir Ammar power plant,Suomi NPP,21,224
+2015-02-22,23:53,34.46457,35.89555,0.8,yes,Deir Ammar power plant,Suomi NPP,8,52
+2015-03-05,11:25,34.45064,35.89845,1.0,no,elsewhere,Suomi NPP,15,11
+2015-04-13,23:15,34.46502,35.89181,1.5,yes,Deir Ammar power plant,Suomi NPP,12,185
+2015-04-22,00:05,34.46255,35.89602,0.8,yes,Deir Ammar power plant,Suomi NPP,34,217
+2015-05-05,23:02,34.45385,35.84085,0.5,yes,landfill,Suomi NPP,7,54
+2015-05-09,23:27,34.46577,35.8958,0.7,yes,Deir Ammar power plant,Suomi NPP,3,254
+2015-05-14,23:33,34.45329,35.84041,0.5,yes,landfill,Suomi NPP,25,205
+2015-05-15,23:14,34.45148,35.84915,0.4,yes,by the sea highway,Suomi NPP,3,60
+2015-05-16,22:55,34.45091,35.84961,0.6,yes,by the sea highway,Suomi NPP,11,50
+2015-05-24,00:04,34.46663,35.89322,1.4,yes,Deir Ammar power plant,Suomi NPP,16,212
+2015-05-25,23:27,34.46497,35.89435,0.8,yes,Deir Ammar power plant,Suomi NPP,16,231
+2015-06-04,23:39,34.45164,35.84217,0.3,yes,landfill,Suomi NPP,6,223
+2015-06-19,00:17,34.45355,35.8481,0.8,yes,by the sea highway,Suomi NPP,12,220
+2015-06-19,00:17,34.4485,35.84631,0.6,yes,by the sea highway,Suomi NPP,12,220
+2015-06-21,23:20,34.45194,35.84189,0.2,yes,landfill,Suomi NPP,17,211
+2015-06-25,11:24,34.42762,35.86523,5.1,no,elsewhere,Suomi NPP,31,238
+2015-06-30,00:10,34.45384,35.84162,1.1,yes,landfill,Suomi NPP,14,220
+2015-06-30,00:10,34.4521,35.84859,0.9,yes,by the sea highway,Suomi NPP,14,220
+2015-06-30,00:10,34.45367,35.85017,0.5,yes,by the sea highway,Suomi NPP,14,220
+2015-06-30,00:10,34.45044,35.84134,0.5,yes,elsewhere,Suomi NPP,14,220
+2015-07-12,23:26,34.45229,35.85126,3.3,yes,by the sea highway,Suomi NPP,15,223
+2015-07-21,09:56,34.40475,35.81612,8.7,no,elsewhere,Suomi NPP,18,245
+2015-08-07,23:39,34.46417,35.89594,1.1,yes,Deir Ammar power plant,Suomi NPP,3,194
+2015-08-11,22:23,34.45308,35.84779,2.3,yes,by the sea highway,Suomi NPP,22,224
+2015-08-14,23:07,34.4645,35.89574,2.9,yes,Deir Ammar power plant,Suomi NPP,11,211
+2015-08-21,00:35,34.45195,35.84946,1.8,yes,by the sea highway,Suomi NPP,10,242
+2015-08-29,23:26,34.46399,35.89199,2.2,yes,Deir Ammar power plant,Suomi NPP,9,230
+2015-09-07,00:16,34.44858,35.8431,0.8,yes,elsewhere,Suomi NPP,6,52
+2015-09-07,00:16,34.44979,35.84189,0.7,yes,elsewhere,Suomi NPP,6,52
+2015-09-11,10:20,34.45598,35.86814,5.6,no,elsewhere,Suomi NPP,12,345
+2015-09-11,10:20,34.45547,35.87051,5.0,no,elsewhere,Suomi NPP,12,345
+2015-09-20,23:13,34.45395,35.84863,1.6,yes,by the sea highway,Suomi NPP,1,180
+2015-10-01,23:06,34.45004,35.84717,1.4,yes,by the sea highway,Suomi NPP,9,263
+2015-10-01,23:06,34.45069,35.84108,1.8,yes,elsewhere,Suomi NPP,9,263
+2015-10-01,23:06,34.45114,35.84671,2.1,yes,by the sea highway,Suomi NPP,9,263
+2015-10-16,23:25,34.46476,35.896,1.1,yes,Deir Ammar power plant,Suomi NPP,5,351
+2015-10-18,22:47,34.46665,35.8933,1.0,yes,Deir Ammar power plant,Suomi NPP,4,354
+2015-10-20,00:09,34.46405,35.89509,0.8,yes,Deir Ammar power plant,Suomi NPP,7,229
+2015-10-21,23:31,34.4649,35.89608,1.3,yes,Deir Ammar power plant,Suomi NPP,3,167
+2015-10-31,00:02,34.46243,35.89583,0.8,yes,Deir Ammar power plant,Suomi NPP,2,9
+2015-10-31,23:44,34.46569,35.89642,1.4,yes,Deir Ammar power plant,Suomi NPP,10,31
+2015-11-02,23:06,34.4664,35.89212,1.8,yes,Deir Ammar power plant,Suomi NPP,21,69
+2015-11-05,00:09,34.46516,35.89511,1.0,yes,Deir Ammar power plant,Suomi NPP,8,124
+2015-11-06,23:31,34.46385,35.8943,1.3,yes,Deir Ammar power plant,Suomi NPP,4,24
+2015-11-11,23:37,34.46618,35.89242,2.0,yes,Deir Ammar power plant,Suomi NPP,1,56
+2015-11-21,00:09,34.46639,35.89598,0.8,yes,Deir Ammar power plant,Suomi NPP,8,90
+2015-11-21,23:50,34.46516,35.89523,2.4,yes,Deir Ammar power plant,Suomi NPP,5,115
+2015-11-29,23:00,34.46498,35.8924,1.1,yes,Deir Ammar power plant,Suomi NPP,20,221
+2015-12-08,23:31,34.46507,35.89349,1.7,yes,Deir Ammar power plant,Suomi NPP,4,53
+2015-12-13,23:37,34.46441,35.8954,1.8,yes,Deir Ammar power plant,Suomi NPP,8,83
+2015-12-14,23:18,34.4659,35.89309,1.9,yes,Deir Ammar power plant,Suomi NPP,9,217
+2015-12-20,23:06,34.46572,35.89296,1.2,yes,Deir Ammar power plant,Suomi NPP,4,104
+2015-12-21,22:47,34.45348,35.84899,0.4,yes,by the sea highway,Suomi NPP,7,63
+2015-12-21,22:47,34.45223,35.84407,0.7,yes,by the sea highway,Suomi NPP,7,63
+2015-12-21,22:47,34.45195,35.84776,0.7,yes,by the sea highway,Suomi NPP,7,63
+2015-12-23,00:08,34.46626,35.89634,1.5,yes,Deir Ammar power plant,Suomi NPP,8,95
+2015-12-24,23:31,34.46506,35.89576,1.6,yes,Deir Ammar power plant,Suomi NPP,5,86
+2015-12-25,23:12,34.46491,35.89273,1.1,yes,Deir Ammar power plant,Suomi NPP,16,203
+2015-12-25,23:12,34.46466,35.89556,1.9,yes,Deir Ammar power plant,Suomi NPP,16,203
+2015-12-29,23:37,34.46612,35.89285,1.6,yes,Deir Ammar power plant,Suomi NPP,13,193
+2016-01-09,23:31,34.46548,35.89433,1.1,yes,Deir Ammar power plant,Suomi NPP,7,186
+2016-01-13,00:14,34.46556,35.8957,1.0,yes,Deir Ammar power plant,Suomi NPP,8,135
+2016-01-13,23:55,34.46581,35.89618,1.1,yes,Deir Ammar power plant,Suomi NPP,24,215
+2016-01-13,23:56,34.46352,35.89355,0.7,yes,Deir Ammar power plant,Suomi NPP,24,215
+2016-01-15,23:18,34.46534,35.89587,0.7,yes,Deir Ammar power plant,Suomi NPP,4,68
+2016-01-17,22:40,34.46378,35.89376,0.5,yes,Deir Ammar power plant,Suomi NPP,8,139
+2016-01-31,23:18,34.4642,35.89586,1.3,yes,Deir Ammar power plant,Suomi NPP,3,148
+2016-02-02,22:40,34.46476,35.8931,1.2,yes,Deir Ammar power plant,Suomi NPP,7,157
+2016-02-04,23:43,34.46456,35.89364,2.0,yes,Deir Ammar power plant,Suomi NPP,10,116
+2016-02-05,23:24,34.46441,35.89405,1.1,yes,Deir Ammar power plant,Suomi NPP,34,210
+2016-02-07,22:46,34.46367,35.89431,0.8,yes,Deir Ammar power plant,Suomi NPP,7,219
+2016-02-07,22:46,34.46518,35.89344,1.6,yes,Deir Ammar power plant,Suomi NPP,7,219
+2016-02-10,23:30,34.46365,35.89405,0.6,yes,Deir Ammar power plant,Suomi NPP,12,229
+2016-02-15,23:36,34.46541,35.89514,1.2,yes,Deir Ammar power plant,Suomi NPP,5,62
+2016-02-16,23:17,34.46373,35.8924,1.1,yes,Deir Ammar power plant,Suomi NPP,11,75
+2016-02-17,22:58,34.46606,35.89391,1.0,yes,Deir Ammar power plant,Suomi NPP,7,117
+2016-02-23,22:46,34.46651,35.89461,1.3,yes,Deir Ammar power plant,Suomi NPP,13,199
+2016-02-23,22:46,34.46584,35.89457,1.1,yes,Deir Ammar power plant,Suomi NPP,13,199
+2016-02-26,23:30,34.46572,35.89487,0.9,yes,Deir Ammar power plant,Suomi NPP,13,172
+2016-03-01,00:13,34.46368,35.89501,0.8,yes,Deir Ammar power plant,Suomi NPP,10,111
+2016-03-07,23:42,34.46354,35.89543,0.5,yes,Deir Ammar power plant,Suomi NPP,15,99
+2016-03-12,00:07,34.45071,35.85019,0.2,yes,by the sea highway,Suomi NPP,6,35
+2016-04-05,22:58,34.44797,35.84879,0.4,yes,by the sea highway,Suomi NPP,1,198
+2016-04-06,22:39,34.44888,35.84784,0.4,yes,by the sea highway,Suomi NPP,7,195
+2016-04-10,10:42,34.3966,35.82806,2.9,no,elsewhere,Suomi NPP,12,238
+2016-04-15,23:11,34.44863,35.84766,1.0,yes,by the sea highway,Suomi NPP,18,211
+2016-04-18,23:54,34.46344,35.89352,1.1,yes,Deir Ammar power plant,Suomi NPP,11,65
+2016-04-21,22:58,34.46328,35.89182,1.2,yes,Deir Ammar power plant,Suomi NPP,12,223
+2016-04-21,22:58,34.4653,35.89518,0.7,yes,Deir Ammar power plant,Suomi NPP,12,223
+2016-04-25,23:23,34.46434,35.89511,1.1,yes,Deir Ammar power plant,Suomi NPP,17,202
+2016-04-27,22:45,34.46473,35.8927,1.0,yes,Deir Ammar power plant,Suomi NPP,24,219
+2016-04-29,00:07,34.45258,35.84977,0.3,yes,by the sea highway,Suomi NPP,5,222
+2016-04-29,00:07,34.46289,35.89497,0.5,yes,Deir Ammar power plant,Suomi NPP,5,222
+2016-04-30,23:29,34.46494,35.89629,0.8,yes,Deir Ammar power plant,Suomi NPP,8,61
+2016-05-05,23:36,34.46487,35.89476,0.9,yes,Deir Ammar power plant,Suomi NPP,14,246
+2016-05-05,23:36,34.44822,35.84836,0.3,yes,by the sea highway,Suomi NPP,14,246
+2016-05-10,00:01,34.45181,35.84602,1.0,yes,by the sea highway,Suomi NPP,5,360
+2016-05-10,00:01,34.45287,35.85194,0.8,yes,by the sea highway,Suomi NPP,5,360
+2016-05-13,22:45,34.44765,35.84849,0.4,yes,by the sea highway,Suomi NPP,6,162
+2016-05-20,00:13,34.46235,35.89323,0.6,yes,Deir Ammar power plant,Suomi NPP,16,210
+2016-05-21,23:36,34.46413,35.8924,0.9,yes,Deir Ammar power plant,Suomi NPP,3,36
+2016-05-22,23:17,34.46662,35.89367,0.9,yes,Deir Ammar power plant,Suomi NPP,28,229
+2016-05-26,23:42,34.46377,35.89215,1.1,yes,Deir Ammar power plant,Suomi NPP,22,213
+2016-05-27,23:23,34.46508,35.89378,0.7,yes,Deir Ammar power plant,Suomi NPP,27,205
+2016-05-27,23:23,34.4528,35.83915,0.5,yes,landfill,Suomi NPP,27,205
+2016-05-27,23:23,34.45154,35.84753,1.1,yes,by the sea highway,Suomi NPP,27,205
+2016-06-07,23:17,34.45259,35.84824,0.2,yes,by the sea highway,Suomi NPP,10,234
+2016-06-08,22:58,34.4506,35.84578,1.1,yes,by the sea highway,Suomi NPP,20,208
+2016-06-17,23:29,34.44834,35.84912,0.6,yes,by the sea highway,Suomi NPP,7,102
+2016-06-28,23:23,34.45307,35.84126,1.2,yes,landfill,Suomi NPP,14,224
+2016-06-28,23:23,34.45181,35.84965,0.7,yes,by the sea highway,Suomi NPP,14,224
+2016-07-02,11:26,34.40721,35.83782,4.7,no,elsewhere,Suomi NPP,19,243
+2016-07-17,00:25,34.45316,35.84712,1.6,yes,by the sea highway,Suomi NPP,10,217
+2016-07-24,23:35,34.46395,35.89301,2.0,yes,Deir Ammar power plant,Suomi NPP,13,202
+2016-08-08,23:54,34.46487,35.89409,2.0,yes,Deir Ammar power plant,Suomi NPP,11,201
+2016-08-09,11:14,34.41053,35.86678,2.8,no,elsewhere,Suomi NPP,21,244
+2016-08-09,11:14,34.41964,35.85957,8.9,no,elsewhere,Suomi NPP,21,244
+2016-08-09,11:14,34.42316,35.85859,6.1,no,elsewhere,Suomi NPP,21,244
+2016-08-09,23:35,34.46624,35.89411,2.5,yes,Deir Ammar power plant,Suomi NPP,14,217
+2016-08-14,23:42,34.46597,35.89306,2.5,yes,Deir Ammar power plant,Suomi NPP,15,216
+2016-09-18,22:45,34.45222,35.84646,0.8,yes,by the sea highway,Suomi NPP,7,202
+2016-09-24,10:11,34.42739,35.83514,1.7,no,elsewhere,Suomi NPP,21,10
+2016-09-24,10:11,34.42808,35.83746,1.7,no,elsewhere,Suomi NPP,21,10
+2016-09-27,23:16,34.45253,35.84806,0.6,yes,by the sea highway,Suomi NPP,12,240
+2016-10-02,11:01,34.45169,35.84088,3.8,no,landfill,Suomi NPP,10,338
+2016-10-08,23:10,34.45187,35.84949,0.8,yes,by the sea highway,Suomi NPP,2,217
+2016-10-08,23:10,34.45158,35.85117,0.6,yes,by the sea highway,Suomi NPP,2,217
+2016-10-09,10:30,34.41085,35.89749,2.6,no,elsewhere,Suomi NPP,13,267
+2016-10-17,23:42,34.46396,35.89527,2.0,yes,Deir Ammar power plant,Suomi NPP,6,212
+2016-10-20,22:45,34.45404,35.84708,1.1,yes,by the sea highway,Suomi NPP,10,36
+2016-10-22,23:48,34.4486,35.84732,0.7,yes,by the sea highway,Suomi NPP,5,278
+2016-11-03,23:23,34.46487,35.89256,1.1,yes,Deir Ammar power plant,Suomi NPP,10,84
+2016-11-12,00:13,34.4477,35.84698,0.8,yes,elsewhere,Suomi NPP,9,19
+2016-11-12,23:54,34.45161,35.8417,0.5,yes,landfill,Suomi NPP,5,356
+2016-11-14,23:17,34.45133,35.85008,0.5,yes,by the sea highway,Suomi NPP,9,16
+2016-11-15,22:58,34.45021,35.84602,0.6,yes,by the sea highway,Suomi NPP,23,230
+2016-11-21,22:45,34.45221,35.84238,1.0,yes,landfill,Suomi NPP,14,88
+2016-11-24,23:29,34.45167,35.84705,0.2,yes,by the sea highway,Suomi NPP,9,111
+2016-12-11,23:10,34.3957,35.81733,63.9,yes,elsewhere,Suomi NPP,13,206
+2016-12-11,23:10,34.39871,35.82291,63.9,yes,elsewhere,Suomi NPP,13,206
+2016-12-11,23:10,34.39935,35.81778,63.9,yes,elsewhere,Suomi NPP,13,206
+2016-12-12,22:51,34.39915,35.82212,3.7,yes,elsewhere,Suomi NPP,25,198
+2016-12-12,22:51,34.3997,35.81577,4.0,yes,elsewhere,Suomi NPP,25,198
+2017-01-15,23:54,34.46469,35.89356,1.9,yes,Deir Ammar power plant,Suomi NPP,5,70
+2017-01-16,23:35,34.46464,35.89326,1.0,yes,Deir Ammar power plant,Suomi NPP,1,108
+2017-01-18,22:57,34.46571,35.89176,0.9,yes,Deir Ammar power plant,Suomi NPP,5,207
+2017-01-20,00:19,34.44818,35.85,1.3,yes,by the sea highway,Suomi NPP,6,169
+2017-01-22,23:22,34.46412,35.89505,0.7,yes,Deir Ammar power plant,Suomi NPP,6,68
+2017-01-23,23:04,34.46413,35.89207,1.0,yes,Deir Ammar power plant,Suomi NPP,6,165
+2017-02-21,00:19,34.45108,35.85009,1.0,yes,by the sea highway,Suomi NPP,4,132
+2017-02-21,00:19,34.44819,35.84696,1.1,yes,by the sea highway,Suomi NPP,4,132
+2017-03-27,23:22,34.45438,35.84785,1.1,yes,by the sea highway,Suomi NPP,4,209
+2017-03-27,23:22,34.45107,35.84713,1.1,yes,by the sea highway,Suomi NPP,4,209
+2017-03-28,23:03,34.45031,35.84794,1.8,yes,by the sea highway,Suomi NPP,5,144
+2017-05-13,23:41,34.46465,35.8929,0.7,yes,Deir Ammar power plant,Suomi NPP,1,180
+2017-05-23,23:53,34.45208,35.84684,0.3,yes,by the sea highway,Suomi NPP,10,200
+2017-06-08,00:12,34.44806,35.84977,1.9,yes,by the sea highway,Suomi NPP,4,81
+2017-06-10,10:54,34.45068,35.84772,5.4,no,by the sea highway,Suomi NPP,21,250
+2017-06-10,10:54,34.44698,35.8483,5.4,no,elsewhere,Suomi NPP,21,250
+2017-06-18,11:44,34.39552,35.82642,14.3,no,elsewhere,Suomi NPP,19,260
+2017-06-18,11:44,34.39559,35.82547,11.3,no,elsewhere,Suomi NPP,19,260
+2017-07-01,11:00,34.40954,35.84,2.6,no,elsewhere,Suomi NPP,9,303
+2017-07-05,23:47,34.45044,35.84668,0.5,yes,by the sea highway,Suomi NPP,4,225
+2017-07-15,23:59,34.44797,35.8345,1.8,yes,elsewhere,Suomi NPP,1,360
+2017-07-26,23:53,34.45144,35.84555,2.3,yes,by the sea highway,Suomi NPP,4,96
+2017-07-27,23:34,34.46349,35.89578,1.3,yes,Deir Ammar power plant,Suomi NPP,4,222
+2017-08-07,23:28,34.46518,35.89578,1.2,yes,Deir Ammar power plant,Suomi NPP,5,27
+2017-09-06,10:04,34.44853,35.89963,3.3,no,elsewhere,Suomi NPP,27,237
+2017-09-06,10:04,34.43621,35.82431,6.5,no,elsewhere,Suomi NPP,27,237
+2017-09-06,22:26,34.45299,35.8569,3.5,yes,elsewhere,Suomi NPP,15,217
+2017-09-06,22:26,34.45321,35.8496,5.3,yes,by the sea highway,Suomi NPP,15,217
+2017-09-06,22:26,34.45107,35.85233,5.4,yes,by the sea highway,Suomi NPP,15,217
+2017-09-07,00:06,34.45029,35.85421,1.0,yes,elsewhere,Suomi NPP,13,201
+2017-12-13,23:29,34.46499,35.89454,0.7,yes,Deir Ammar power plant,Suomi NPP,7,183
+2018-01-03,23:35,34.46455,35.89587,0.7,yes,Deir Ammar power plant,Suomi NPP,7,111
+2018-01-08,23:41,34.46346,35.89644,0.6,yes,Deir Ammar power plant,Suomi NPP,4,29
+2018-01-15,23:10,34.45352,35.84975,0.5,yes,by the sea highway,Suomi NPP,8,216
+2018-01-18,00:12,34.45016,35.83281,0.7,yes,elsewhere,Suomi NPP,18,193
+2018-01-19,23:35,34.46528,35.8958,1.3,yes,Deir Ammar power plant,Suomi NPP,6,158
+2018-03-09,23:15,34.46619,35.89407,1.0,yes,Deir Ammar power plant,Suomi NPP,6,166
+2018-03-12,23:59,34.45057,35.85233,0.7,yes,by the sea highway,Suomi NPP,4,185
+2018-03-12,23:59,34.45187,35.84672,0.7,yes,by the sea highway,Suomi NPP,4,185
+2018-03-14,23:22,34.46434,35.89452,0.7,yes,Deir Ammar power plant,Suomi NPP,10,232
+2018-03-18,00:06,34.44672,35.8339,0.3,yes,elsewhere,Suomi NPP,5,12
+2018-03-20,23:09,34.46487,35.89617,0.7,yes,Deir Ammar power plant,Suomi NPP,1,360
+2018-03-24,23:34,34.46477,35.89581,0.5,yes,Deir Ammar power plant,Suomi NPP,15,205
+2018-03-25,23:16,34.46405,35.8937,1.0,yes,Deir Ammar power plant,Suomi NPP,6,52
+2018-03-29,23:41,34.46469,35.89371,1.4,yes,Deir Ammar power plant,Suomi NPP,22,196
+2018-03-30,23:22,34.4635,35.89304,0.6,yes,Deir Ammar power plant,Suomi NPP,5,216
+2018-03-30,23:22,34.46681,35.89376,0.6,yes,Deir Ammar power plant,Suomi NPP,5,216
+2018-03-31,23:03,34.46431,35.89405,1.9,yes,Deir Ammar power plant,Suomi NPP,8,60
+2018-04-01,22:44,34.4646,35.89264,0.7,yes,Deir Ammar power plant,Suomi NPP,3,74
+2018-04-01,23:34,34.46405,35.89456,1.0,yes,Deir Ammar power plant,NOAA-20,2,117
+2018-04-02,23:16,34.46606,35.893,1.4,yes,Deir Ammar power plant,NOAA-20,5,210
+2018-04-02,23:16,34.44967,35.83465,0.4,yes,elsewhere,NOAA-20,5,210
+2018-04-03,00:06,34.46422,35.89395,0.4,yes,Deir Ammar power plant,Suomi NPP,6,191
+2018-04-03,22:57,34.46595,35.89628,0.9,yes,Deir Ammar power plant,NOAA-20,4,24
+2018-04-03,23:47,34.46594,35.89257,1.5,yes,Deir Ammar power plant,Suomi NPP,2,153
+2018-04-04,23:28,34.44823,35.8339,0.2,yes,elsewhere,Suomi NPP,4,84
+2018-04-04,23:28,34.46576,35.89464,1.4,yes,Deir Ammar power plant,Suomi NPP,4,84
+2018-04-05,00:18,34.45084,35.85033,0.5,yes,by the sea highway,NOAA-20,2,90
+2018-04-05,23:09,34.46496,35.89425,1.0,yes,Deir Ammar power plant,Suomi NPP,2,45
+2018-04-06,23:41,34.46473,35.89603,0.7,yes,Deir Ammar power plant,NOAA-20,4,114
+2018-04-06,23:41,34.45095,35.84977,0.4,yes,by the sea highway,NOAA-20,4,114
+2018-04-08,23:03,34.4661,35.89248,1.6,yes,Deir Ammar power plant,NOAA-20,3,180
+2018-04-10,23:16,34.46588,35.8943,1.5,yes,Deir Ammar power plant,Suomi NPP,4,180
+2018-04-12,23:28,34.4641,35.89619,0.8,yes,Deir Ammar power plant,NOAA-20,1,135
+2018-04-13,23:09,34.46569,35.89514,1.3,yes,Deir Ammar power plant,NOAA-20,3,63
+2018-04-14,22:50,34.4647,35.89236,1.1,yes,Deir Ammar power plant,NOAA-20,4,80
+2018-04-14,23:41,34.46437,35.89442,1.2,yes,Deir Ammar power plant,Suomi NPP,5,73
+2018-04-15,23:22,34.46491,35.89398,1.3,yes,Deir Ammar power plant,Suomi NPP,4,95
+2018-04-17,22:44,34.46413,35.89228,0.9,yes,Deir Ammar power plant,Suomi NPP,3,130
+2018-04-17,23:34,34.46637,35.89638,1.2,yes,Deir Ammar power plant,NOAA-20,4,100
+2018-04-18,22:25,34.4524,35.84674,0.6,yes,by the sea highway,Suomi NPP,3,324
+2018-04-18,23:15,34.46388,35.89434,0.7,yes,Deir Ammar power plant,NOAA-20,3,76
+2018-04-18,23:15,34.45301,35.84621,0.7,yes,by the sea highway,NOAA-20,3,76
+2018-04-18,23:15,34.4524,35.85071,0.4,yes,by the sea highway,NOAA-20,3,76
+2018-04-19,00:06,34.44793,35.84904,0.5,yes,by the sea highway,Suomi NPP,4,29
+2018-04-20,23:28,34.46614,35.89456,0.7,yes,Deir Ammar power plant,Suomi NPP,20,203
+2018-04-20,23:28,34.46284,35.89374,0.5,yes,Deir Ammar power plant,Suomi NPP,20,203
+2018-04-21,23:09,34.46604,35.89358,1.6,yes,Deir Ammar power plant,Suomi NPP,5,132
+2018-04-22,23:40,34.46663,35.89637,1.5,yes,Deir Ammar power plant,NOAA-20,4,170
+2018-04-23,23:22,34.46676,35.89508,1.5,yes,Deir Ammar power plant,NOAA-20,6,63
+2018-04-23,23:22,34.44981,35.85055,0.3,yes,by the sea highway,NOAA-20,6,63
+2018-04-24,00:12,34.44997,35.84908,0.9,yes,by the sea highway,Suomi NPP,9,58
+2018-04-24,23:53,34.46521,35.89415,0.7,yes,Deir Ammar power plant,Suomi NPP,12,141
+2018-04-29,23:09,34.46431,35.89626,1.0,yes,Deir Ammar power plant,NOAA-20,3,111
+2018-04-30,00:00,34.46477,35.89505,0.3,yes,Deir Ammar power plant,Suomi NPP,4,105
+2018-04-30,23:41,34.46384,35.89206,1.1,yes,Deir Ammar power plant,Suomi NPP,5,135
+2018-05-02,23:53,34.46343,35.89595,0.7,yes,Deir Ammar power plant,NOAA-20,4,135
+2018-05-03,22:44,34.46291,35.89305,0.4,yes,Deir Ammar power plant,Suomi NPP,7,152
+2018-05-03,23:34,34.46666,35.89548,1.0,yes,Deir Ammar power plant,NOAA-20,7,145
+2018-05-04,23:15,34.46561,35.89308,1.1,yes,Deir Ammar power plant,NOAA-20,6,140
+2018-05-05,00:06,34.4642,35.89466,0.4,yes,Deir Ammar power plant,Suomi NPP,10,143
+2018-05-08,23:40,34.46511,35.89573,0.8,yes,Deir Ammar power plant,NOAA-20,9,180
+2018-05-08,23:40,34.46471,35.89465,0.9,yes,Deir Ammar power plant,NOAA-20,9,180
+2018-05-09,23:22,34.46466,35.89251,0.7,yes,Deir Ammar power plant,NOAA-20,5,207
+2018-05-10,23:03,34.4671,35.89613,1.4,yes,Deir Ammar power plant,NOAA-20,5,180
+2018-05-10,23:53,34.45081,35.84364,0.5,yes,by the sea highway,Suomi NPP,5,180
+2018-05-10,23:53,34.44979,35.84831,0.7,yes,by the sea highway,Suomi NPP,5,180
+2018-05-12,23:16,34.46601,35.89538,0.8,yes,Deir Ammar power plant,Suomi NPP,16,220
+2018-05-13,00:05,34.45235,35.84813,0.8,yes,by the sea highway,NOAA-20,16,219
+2018-05-13,00:05,34.45151,35.8515,0.9,yes,by the sea highway,NOAA-20,16,219
+2018-05-13,00:05,34.45326,35.84869,0.8,yes,by the sea highway,NOAA-20,16,219
+2018-05-13,00:05,34.45243,35.85207,0.9,yes,by the sea highway,NOAA-20,16,219
+2018-05-13,22:57,34.46309,35.89516,0.8,yes,Deir Ammar power plant,Suomi NPP,5,212
+2018-05-13,23:47,34.46609,35.8938,1.1,yes,Deir Ammar power plant,NOAA-20,5,197
+2018-05-14,22:38,34.46521,35.89331,0.9,yes,Deir Ammar power plant,Suomi NPP,3,148
+2018-05-14,23:28,34.46424,35.89318,1.0,yes,Deir Ammar power plant,NOAA-20,3,148
+2018-05-16,22:50,34.46547,35.89225,1.0,yes,Deir Ammar power plant,NOAA-20,5,70
+2018-05-16,23:41,34.46536,35.89431,1.1,yes,Deir Ammar power plant,Suomi NPP,5,67
+2018-05-17,23:22,34.46558,35.89575,0.8,yes,Deir Ammar power plant,Suomi NPP,6,148
+2018-05-18,23:03,34.46586,35.89311,1.2,yes,Deir Ammar power plant,Suomi NPP,5,94
+2018-05-20,23:15,34.46661,35.89539,1.1,yes,Deir Ammar power plant,NOAA-20,1,135
+2018-05-23,23:09,34.46317,35.89609,0.7,yes,Deir Ammar power plant,Suomi NPP,3,97
+2018-05-24,22:51,34.46491,35.89443,1.5,yes,Deir Ammar power plant,Suomi NPP,5,67
+2018-05-25,23:21,34.4644,35.89291,1.2,yes,Deir Ammar power plant,NOAA-20,3,60
+2018-05-26,23:53,34.4661,35.89566,1.2,yes,Deir Ammar power plant,Suomi NPP,2,79
+2018-05-29,23:46,34.46569,35.89291,2.7,yes,Deir Ammar power plant,NOAA-20,4,218
+2018-05-29,23:46,34.46434,35.89769,1.9,yes,Deir Ammar power plant,NOAA-20,4,218
+2018-05-30,23:28,34.46651,35.8963,0.6,yes,Deir Ammar power plant,NOAA-20,5,219
+2018-05-31,23:09,34.46566,35.89205,0.8,yes,Deir Ammar power plant,NOAA-20,5,228
+2018-05-31,23:09,34.46479,35.89548,1.6,yes,Deir Ammar power plant,NOAA-20,5,228
+2018-06-01,22:50,34.46553,35.89227,1.1,yes,Deir Ammar power plant,NOAA-20,6,207
+2018-06-01,23:41,34.46559,35.89382,1.3,yes,Deir Ammar power plant,Suomi NPP,7,229
+2018-06-02,22:31,34.46653,35.89378,1.2,yes,Deir Ammar power plant,NOAA-20,3,167
+2018-06-02,23:22,34.46491,35.89505,1.1,yes,Deir Ammar power plant,Suomi NPP,3,162
+2018-06-03,23:03,34.46597,35.8942,0.9,yes,Deir Ammar power plant,Suomi NPP,3,148
+2018-06-03,23:53,34.46635,35.89454,1.2,yes,Deir Ammar power plant,NOAA-20,3,148
+2018-06-07,23:28,34.46561,35.89528,1.5,yes,Deir Ammar power plant,Suomi NPP,6,73
+2018-06-15,23:27,34.46538,35.89688,0.7,yes,Deir Ammar power plant,NOAA-20,2,112
+2018-06-18,23:22,34.4641,35.89418,0.9,yes,Deir Ammar power plant,Suomi NPP,8,211
+2018-06-19,23:53,34.46627,35.89382,1.7,yes,Deir Ammar power plant,NOAA-20,6,245
+2018-06-20,22:44,34.46629,35.89306,1.2,yes,Deir Ammar power plant,Suomi NPP,7,198
+2018-06-20,23:34,34.46513,35.89288,1.2,yes,Deir Ammar power plant,NOAA-20,7,196
+2018-06-21,23:15,34.46674,35.89288,1.3,yes,Deir Ammar power plant,NOAA-20,12,223
+2018-06-22,23:47,34.46392,35.8948,1.2,yes,Deir Ammar power plant,Suomi NPP,13,218
+2018-06-22,23:47,34.46406,35.89413,1.7,yes,Deir Ammar power plant,Suomi NPP,13,218
+2018-06-23,23:28,34.45089,35.84879,0.8,yes,by the sea highway,Suomi NPP,8,201
+2018-06-23,23:28,34.46386,35.89528,1.5,yes,Deir Ammar power plant,Suomi NPP,8,201
+2018-06-24,23:09,34.46665,35.89183,2.2,yes,Deir Ammar power plant,Suomi NPP,5,205
+2018-06-24,23:59,34.46627,35.89384,1.9,yes,Deir Ammar power plant,NOAA-20,5,205
+2018-06-25,23:40,34.46363,35.89553,1.9,yes,Deir Ammar power plant,NOAA-20,3,220
+2018-06-26,23:21,34.46451,35.89457,1.4,yes,Deir Ammar power plant,NOAA-20,4,61
+2018-06-27,00:12,34.46461,35.89459,1.4,yes,Deir Ammar power plant,Suomi NPP,8,45
+2018-06-28,23:35,34.46676,35.89321,1.6,yes,Deir Ammar power plant,Suomi NPP,16,234
+2018-07-04,23:22,34.46581,35.8955,1.6,yes,Deir Ammar power plant,Suomi NPP,1,90
+2018-07-06,09:32,34.43588,35.87733,4.1,no,elsewhere,NOAA-20,20,242
+2018-07-07,23:15,34.46642,35.8946,2.1,yes,Deir Ammar power plant,NOAA-20,3,97
+2018-07-09,23:28,34.4506,35.84397,1.5,yes,by the sea highway,Suomi NPP,0,135
+2018-07-11,11:19,34.40677,35.84128,2.1,no,elsewhere,NOAA-20,18,253
+2018-07-11,23:40,34.46538,35.89384,2.6,yes,Deir Ammar power plant,NOAA-20,10,207
+2018-07-12,23:21,34.46554,35.89458,2.0,yes,Deir Ammar power plant,NOAA-20,7,198
+2018-07-15,23:16,34.4666,35.89283,1.6,yes,Deir Ammar power plant,Suomi NPP,1,124
+2018-07-15,23:16,34.46516,35.89488,1.7,yes,Deir Ammar power plant,Suomi NPP,1,124
+2018-07-20,23:22,34.46563,35.8941,1.7,yes,Deir Ammar power plant,Suomi NPP,10,201
+2018-07-28,23:22,34.467,35.89281,1.8,yes,Deir Ammar power plant,NOAA-20,12,187
+2018-07-30,23:35,34.4657,35.89265,2.0,yes,Deir Ammar power plant,Suomi NPP,7,201
+2018-08-03,10:47,34.42887,35.83294,3.0,no,elsewhere,NOAA-20,23,243
+2018-08-13,11:00,34.39433,35.83096,34.8,no,elsewhere,NOAA-20,22,242
+2018-08-13,11:00,34.3934,35.82226,49.7,no,elsewhere,NOAA-20,22,242
+2018-09-06,23:22,34.46427,35.89346,2.1,yes,Deir Ammar power plant,Suomi NPP,16,202
+2018-09-09,23:15,34.46595,35.89455,1.2,yes,Deir Ammar power plant,NOAA-20,7,174
+2018-09-18,23:47,34.4524,35.84679,1.2,yes,by the sea highway,NOAA-20,4,171
+2018-09-26,10:35,34.40707,35.86729,1.0,no,elsewhere,NOAA-20,8,304
+2018-11-04,23:16,34.4664,35.89351,1.1,yes,Deir Ammar power plant,Suomi NPP,3,135
+2019-02-22,00:12,34.44954,35.84863,0.4,yes,by the sea highway,Suomi NPP,4,146
+2019-03-19,23:35,34.45221,35.85061,1.2,yes,by the sea highway,NOAA-20,2,45
+2019-04-07,23:28,34.4646,35.89552,0.6,yes,Deir Ammar power plant,Suomi NPP,2,135
+2019-04-11,23:53,34.45245,35.85072,0.4,yes,by the sea highway,Suomi NPP,4,95
+2019-04-11,23:53,34.44831,35.84935,0.4,yes,by the sea highway,Suomi NPP,4,95
+2019-04-29,23:16,34.46418,35.89273,0.6,yes,Deir Ammar power plant,Suomi NPP,4,156
+2019-04-30,22:57,34.46444,35.89391,0.9,yes,Deir Ammar power plant,Suomi NPP,3,131
+2019-04-30,23:48,34.46702,35.89336,1.1,yes,Deir Ammar power plant,NOAA-20,1,90
+2019-05-01,23:29,34.4655,35.89466,0.9,yes,Deir Ammar power plant,NOAA-20,4,153
+2019-05-02,23:10,34.4661,35.8936,1.0,yes,Deir Ammar power plant,NOAA-20,6,234
+2019-05-03,22:51,34.46593,35.89578,0.9,yes,Deir Ammar power plant,NOAA-20,12,178
+2019-06-01,00:06,34.45092,35.84438,0.5,yes,by the sea highway,NOAA-20,7,200
+2019-06-04,00:00,34.4492,35.8393,0.7,yes,elsewhere,Suomi NPP,3,153
+2019-06-13,11:00,34.44713,35.8888,2.3,no,elsewhere,NOAA-20,15,227
+2019-06-18,10:17,34.43722,35.87503,3.1,no,elsewhere,Suomi NPP,24,237
+2019-06-19,00:19,34.45113,35.84962,0.6,yes,by the sea highway,Suomi NPP,9,212
+2019-06-19,09:58,34.40027,35.8115,6.3,no,elsewhere,Suomi NPP,22,242
+2019-06-19,10:48,34.40453,35.81655,2.7,no,elsewhere,NOAA-20,23,242
+2019-06-19,10:48,34.40343,35.81777,1.8,no,elsewhere,NOAA-20,23,242
+2019-06-19,11:38,34.40314,35.81456,1.9,no,elsewhere,Suomi NPP,23,237
+2019-06-19,11:38,34.40237,35.81477,7.2,no,elsewhere,Suomi NPP,23,237
+2019-06-29,10:10,34.43126,35.85984,3.7,no,elsewhere,Suomi NPP,19,258
+2019-07-12,10:16,34.39492,35.82597,2.3,no,elsewhere,NOAA-20,30,230
+2019-07-12,10:16,34.39272,35.82479,2.5,no,elsewhere,NOAA-20,30,230
+2019-07-12,11:07,34.42354,35.86322,5.7,no,elsewhere,Suomi NPP,30,230
+2019-07-13,22:19,34.43883,35.84401,8.1,yes,elsewhere,NOAA-20,10,207
+2019-07-13,22:19,34.43699,35.84785,10.8,yes,elsewhere,NOAA-20,10,207
+2019-07-13,23:10,34.43884,35.84387,1.9,yes,elsewhere,Suomi NPP,9,213
+2019-07-14,11:19,34.43853,35.85864,1.4,no,elsewhere,NOAA-20,20,246
+2019-07-24,10:42,34.41611,35.82446,4.6,no,elsewhere,Suomi NPP,20,248
+2019-07-28,10:16,34.4545,35.85942,4.4,no,elsewhere,NOAA-20,21,247
+2019-07-28,10:16,34.4525,35.86156,6.5,no,elsewhere,NOAA-20,21,247
+2019-07-30,11:19,34.44281,35.88605,2.6,no,elsewhere,NOAA-20,11,289
+2019-08-01,10:41,34.4369,35.8795,3.9,no,elsewhere,NOAA-20,12,281
+2019-08-19,10:54,34.4292,35.86349,8.8,no,elsewhere,Suomi NPP,9,268
+2019-08-25,10:42,34.41233,35.86291,6.1,no,elsewhere,Suomi NPP,9,300
+2019-08-27,10:53,34.41641,35.86199,2.4,no,elsewhere,NOAA-20,8,306
+2019-10-19,23:22,34.45562,35.85009,1.1,yes,by the sea highway,NOAA-20,4,156
+2019-10-25,23:09,34.45373,35.85135,2.0,yes,by the sea highway,NOAA-20,4,125
+2019-11-12,22:31,34.45206,35.84653,0.7,yes,by the sea highway,NOAA-20,4,142
+2019-11-26,23:09,34.43601,35.83258,0.4,yes,elsewhere,NOAA-20,8,201
+2019-11-28,23:22,34.45238,35.85081,0.6,yes,by the sea highway,Suomi NPP,4,355
+2019-11-30,23:34,34.45309,35.8491,0.7,yes,by the sea highway,NOAA-20,2,149
+2020-02-02,23:35,34.46432,35.89381,0.6,yes,Deir Ammar power plant,NOAA-20,2,172
+2020-02-03,23:16,34.46639,35.89497,0.6,yes,Deir Ammar power plant,NOAA-20,10,149
+2020-02-05,22:38,34.44954,35.84777,0.3,yes,by the sea highway,NOAA-20,8,105
+2020-02-05,23:28,34.4661,35.8945,0.8,yes,Deir Ammar power plant,Suomi NPP,6,118
+2020-02-10,23:34,34.46431,35.89343,1.4,yes,Deir Ammar power plant,Suomi NPP,6,104
+2020-02-13,23:29,34.46571,35.89225,1.2,yes,Deir Ammar power plant,NOAA-20,9,68
+2020-02-22,00:19,34.45072,35.84879,1.0,yes,by the sea highway,NOAA-20,11,197
+2020-03-04,00:13,34.45451,35.8516,1.7,yes,by the sea highway,NOAA-20,4,142
+2020-05-25,23:16,34.46506,35.89658,0.9,yes,Deir Ammar power plant,NOAA-20,6,87
+2020-05-26,23:47,34.46394,35.89388,1.0,yes,Deir Ammar power plant,Suomi NPP,4,31
+2020-05-27,23:28,34.46537,35.89609,0.9,yes,Deir Ammar power plant,Suomi NPP,9,234
+2020-06-03,00:06,34.45352,35.84849,0.3,yes,by the sea highway,NOAA-20,17,209
+2020-06-03,23:48,34.45198,35.84511,0.4,yes,by the sea highway,NOAA-20,4,194
+2020-06-04,23:29,34.45123,35.84959,1.2,yes,by the sea highway,NOAA-20,5,86
+2020-06-11,23:47,34.45346,35.8514,0.9,yes,by the sea highway,Suomi NPP,13,210
+2020-06-13,23:09,34.44928,35.84815,1.2,yes,by the sea highway,Suomi NPP,5,207
+2020-06-13,23:09,34.45216,35.8503,0.8,yes,by the sea highway,Suomi NPP,5,207
+2020-06-13,23:09,34.4485,35.84971,0.8,yes,by the sea highway,Suomi NPP,5,207
+2020-06-16,10:42,34.44247,35.88068,2.9,no,elsewhere,NOAA-20,9,288
+2020-06-17,22:45,34.45325,35.84405,0.3,yes,by the sea highway,NOAA-20,3,113
+2020-06-17,22:45,34.45054,35.84395,0.4,yes,by the sea highway,NOAA-20,3,113
+2020-06-17,23:34,34.4534,35.85198,0.2,yes,by the sea highway,Suomi NPP,2,117
+2020-06-23,23:22,34.45454,35.85528,3.0,yes,elsewhere,Suomi NPP,8,227
+2020-06-27,00:06,34.44936,35.84827,0.4,yes,by the sea highway,Suomi NPP,1,117
+2020-07-20,10:04,34.44551,35.89818,13.1,no,elsewhere,NOAA-20,8,329
+2020-07-20,10:54,34.44401,35.8964,4.2,no,elsewhere,Suomi NPP,8,329
+2020-07-20,10:54,34.44459,35.90128,13.1,no,elsewhere,Suomi NPP,8,329
+2020-07-23,00:18,34.45299,35.84929,1.6,yes,by the sea highway,Suomi NPP,3,167
+2020-07-23,23:10,34.45334,35.85004,2.5,yes,by the sea highway,NOAA-20,3,120
+2020-07-25,10:10,34.44068,35.85984,3.1,no,elsewhere,NOAA-20,17,257
+2020-08-03,10:41,34.44968,35.84585,5.5,no,by the sea highway,NOAA-20,13,283
+2020-08-20,09:33,34.42364,35.86385,8.3,no,elsewhere,Suomi NPP,12,284
+2020-08-20,09:33,34.42413,35.86523,8.8,no,elsewhere,Suomi NPP,12,284
+2020-08-21,10:54,34.43509,35.83035,3.4,no,elsewhere,Suomi NPP,19,254
+2020-08-22,11:25,34.41048,35.86229,2.0,no,elsewhere,NOAA-20,12,268
+2020-08-22,11:25,34.40978,35.86345,1.8,no,elsewhere,NOAA-20,12,268
+2020-08-27,00:12,34.45067,35.84879,1.3,yes,by the sea highway,NOAA-20,8,183
+2020-09-02,09:38,34.42793,35.87042,5.2,no,elsewhere,NOAA-20,6,332
+2020-09-02,09:38,34.4247,35.87164,5.9,no,elsewhere,NOAA-20,6,332
+2020-09-11,23:22,34.45273,35.89706,2.8,yes,elsewhere,Suomi NPP,4,119
+2020-09-20,00:12,34.45097,35.84812,1.2,yes,by the sea highway,Suomi NPP,4,180
+2020-09-22,00:24,34.45096,35.84697,1.2,yes,by the sea highway,NOAA-20,6,184
+2020-09-22,23:16,34.46435,35.89412,2.2,yes,Deir Ammar power plant,Suomi NPP,5,153
+2020-10-01,00:06,34.45393,35.85103,1.2,yes,by the sea highway,Suomi NPP,16,224
+2020-10-06,23:54,34.45065,35.84745,1.2,yes,by the sea highway,Suomi NPP,5,99
+2020-10-15,10:23,34.45687,35.87335,3.6,no,elsewhere,Suomi NPP,7,315
+2020-10-22,00:12,34.45287,35.84866,0.8,yes,by the sea highway,Suomi NPP,5,138
+2020-10-23,23:35,34.45134,35.84853,0.6,yes,by the sea highway,Suomi NPP,3,122
+2020-10-29,23:22,34.45127,35.84553,0.5,yes,by the sea highway,Suomi NPP,5,53
+2020-11-04,23:09,34.45354,35.84668,1.1,yes,by the sea highway,Suomi NPP,18,211
+2020-11-08,23:35,34.46392,35.89257,0.8,yes,Deir Ammar power plant,Suomi NPP,6,105
+2020-11-09,23:16,34.46476,35.89244,0.9,yes,Deir Ammar power plant,Suomi NPP,4,145
+2020-11-10,22:57,34.46604,35.89331,1.4,yes,Deir Ammar power plant,Suomi NPP,3,140
+2020-11-11,23:28,34.46546,35.89354,1.0,yes,Deir Ammar power plant,NOAA-20,4,114
+2020-11-12,23:09,34.4659,35.89213,1.3,yes,Deir Ammar power plant,NOAA-20,4,124
+2020-11-14,23:22,34.46561,35.89332,0.8,yes,Deir Ammar power plant,Suomi NPP,4,186
+2021-01-10,23:53,34.4505,35.84982,0.4,yes,by the sea highway,Suomi NPP,3,196
+2021-01-19,23:35,34.45319,35.84966,1.4,yes,by the sea highway,NOAA-20,22,209
+2021-02-05,23:16,34.46584,35.89402,0.7,yes,Deir Ammar power plant,NOAA-20,1,146
+2021-02-15,23:28,34.45461,35.84715,0.7,yes,by the sea highway,NOAA-20,9,227
+2021-03-26,22:57,34.45208,35.84967,1.8,yes,by the sea highway,NOAA-20,12,155
+2021-03-27,22:38,34.45082,35.84626,0.8,yes,by the sea highway,NOAA-20,4,105
+2021-03-29,23:41,34.45245,35.84909,0.4,yes,by the sea highway,NOAA-20,2,98
+2021-04-03,22:56,34.45034,35.84846,1.0,yes,by the sea highway,Suomi NPP,8,175
+2021-04-06,22:51,34.452,35.84884,0.6,yes,by the sea highway,NOAA-20,8,150
+2021-04-06,23:40,34.45061,35.84754,0.3,yes,by the sea highway,Suomi NPP,8,149
+2021-04-06,23:40,34.44961,35.85061,0.3,yes,by the sea highway,Suomi NPP,8,149
+2021-04-09,23:35,34.44841,35.85019,0.9,yes,by the sea highway,NOAA-20,23,231
+2021-04-09,23:35,34.45258,35.84665,1.8,yes,by the sea highway,NOAA-20,23,231
+2021-04-09,23:35,34.4518,35.85109,1.8,yes,by the sea highway,NOAA-20,23,231
+2021-04-10,23:16,34.4517,35.85078,0.7,yes,by the sea highway,NOAA-20,16,201
+2021-04-20,23:29,34.45344,35.84883,0.3,yes,by the sea highway,NOAA-20,7,227
+2021-04-21,22:18,34.45093,35.84616,1.8,yes,by the sea highway,Suomi NPP,5,212
+2021-04-21,22:18,34.45176,35.84312,2.5,yes,elsewhere,Suomi NPP,5,212
+2021-05-23,22:19,34.45061,35.84619,1.2,yes,by the sea highway,Suomi NPP,4,194
+2021-05-30,11:06,34.39463,35.83761,3.2,no,elsewhere,Suomi NPP,12,291
+2021-06-01,23:41,34.45372,35.85038,0.5,yes,by the sea highway,NOAA-20,14,222
+2021-06-08,09:57,34.43968,35.88827,3.9,no,elsewhere,Suomi NPP,10,285
+2021-06-08,10:48,34.44112,35.88803,3.2,no,elsewhere,NOAA-20,11,287
+2021-06-08,23:59,34.45058,35.85152,0.6,yes,by the sea highway,Suomi NPP,6,214
+2021-06-10,00:31,34.45214,35.84978,1.3,yes,by the sea highway,NOAA-20,3,69
+2021-06-10,11:00,34.44682,35.85126,2.3,no,elsewhere,Suomi NPP,24,254
+2021-06-10,22:32,34.45193,35.84869,0.7,yes,by the sea highway,NOAA-20,14,222
+2021-06-28,23:35,34.45068,35.84902,1.0,yes,by the sea highway,NOAA-20,2,99
+2021-06-30,11:26,34.41027,35.84058,2.2,no,elsewhere,Suomi NPP,10,297
+2021-07-03,00:00,34.45129,35.84874,3.0,yes,by the sea highway,NOAA-20,4,61
+2021-07-04,23:23,34.45355,35.85294,2.1,yes,by the sea highway,NOAA-20,6,191
+2021-07-07,00:25,34.45263,35.84841,1.4,yes,by the sea highway,NOAA-20,1,135
+2021-07-07,00:25,34.45086,35.85446,1.4,yes,elsewhere,NOAA-20,1,135
+2021-07-08,00:06,34.45288,35.85426,1.2,yes,elsewhere,NOAA-20,3,96
+2021-07-11,23:41,34.45342,35.85251,2.2,yes,by the sea highway,Suomi NPP,2,68
+2021-07-12,23:22,34.45374,35.84709,1.7,yes,by the sea highway,Suomi NPP,2,104
+2021-07-14,10:23,34.45135,35.84673,8.5,no,by the sea highway,Suomi NPP,13,272
+2021-07-14,23:35,34.45249,35.85239,1.3,yes,by the sea highway,NOAA-20,2,198
+2021-07-15,22:26,34.41517,35.83181,4.2,yes,elsewhere,Suomi NPP,5,135
+2021-07-15,22:26,34.41077,35.8287,2.3,yes,elsewhere,Suomi NPP,5,135
+2021-07-15,22:26,34.4175,35.82839,4.3,yes,elsewhere,Suomi NPP,5,135
+2021-07-15,23:16,34.41684,35.83091,1.9,yes,elsewhere,NOAA-20,5,135
+2021-07-16,00:06,34.45407,35.85033,1.2,yes,by the sea highway,Suomi NPP,5,135
+2021-07-16,00:06,34.45221,35.84702,2.6,yes,by the sea highway,Suomi NPP,5,135
+2021-07-16,00:06,34.45496,35.84682,1.2,yes,by the sea highway,Suomi NPP,5,135
+2021-07-16,23:47,34.45351,35.85085,2.3,yes,by the sea highway,Suomi NPP,2,112
+2021-07-20,23:23,34.45329,35.85081,3.5,yes,by the sea highway,NOAA-20,15,234
+2021-07-21,23:04,34.4519,35.85376,2.7,yes,by the sea highway,NOAA-20,14,222
+2021-07-29,00:13,34.45048,35.84855,1.7,yes,by the sea highway,NOAA-20,7,162
+2021-07-30,23:35,34.45365,35.85133,1.3,yes,by the sea highway,NOAA-20,2,117
+2021-08-05,10:11,34.40643,35.87039,1.1,no,elsewhere,Suomi NPP,9,259
+2021-08-05,11:01,34.45417,35.85629,1.5,no,elsewhere,NOAA-20,10,255
+2021-08-08,10:54,34.44605,35.84111,5.3,no,elsewhere,Suomi NPP,24,241
+2021-08-10,10:17,34.39091,35.80793,9.7,no,elsewhere,Suomi NPP,19,252
+2021-08-17,11:26,34.4293,35.8913,4.7,no,elsewhere,Suomi NPP,19,250
+2021-09-01,00:25,34.45257,35.85077,2.2,yes,by the sea highway,Suomi NPP,2,158
+2021-09-01,00:25,34.45239,35.84694,5.0,yes,by the sea highway,Suomi NPP,2,158
+2021-09-01,10:54,34.41848,35.86373,2.4,no,elsewhere,NOAA-20,10,293
+2021-09-10,22:58,34.44632,35.82349,0.7,yes,elsewhere,Suomi NPP,19,211
+2021-09-11,10:17,34.41492,35.83044,6.9,no,elsewhere,Suomi NPP,21,239
+2021-09-20,23:10,34.45207,35.84836,0.9,yes,by the sea highway,Suomi NPP,5,73
+2021-09-30,23:23,34.45357,35.84953,1.7,yes,by the sea highway,Suomi NPP,3,159
+2021-10-01,23:04,34.45345,35.8472,1.4,yes,by the sea highway,Suomi NPP,5,73
+2021-10-01,23:54,34.45195,35.84723,0.6,yes,by the sea highway,NOAA-20,5,73
+2021-10-07,23:41,34.45454,35.84896,1.7,yes,by the sea highway,NOAA-20,3,103
+2021-10-18,22:45,34.45065,35.84924,0.8,yes,by the sea highway,Suomi NPP,10,176
+2021-10-18,22:45,34.45244,35.84838,1.4,yes,by the sea highway,Suomi NPP,10,176
+2021-10-18,22:45,34.45093,35.84561,0.8,yes,by the sea highway,Suomi NPP,10,176
+2021-11-09,00:32,34.39302,35.80608,2.1,yes,elsewhere,Suomi NPP,7,147
+2021-11-09,00:32,34.39396,35.80835,2.2,yes,elsewhere,Suomi NPP,7,147
+2021-11-18,00:12,34.4528,35.84276,0.6,yes,landfill,NOAA-20,7,156
+2021-11-23,00:18,34.45362,35.84639,0.3,yes,by the sea highway,NOAA-20,5,120
+2021-11-30,10:18,34.41991,35.85822,4.6,no,elsewhere,Suomi NPP,16,242
+2021-11-30,10:18,34.42366,35.85714,5.6,no,elsewhere,Suomi NPP,16,242
+2021-11-30,11:06,34.42024,35.85807,6.4,no,elsewhere,NOAA-20,21,237
+2021-12-02,23:42,34.45317,35.84936,0.9,yes,by the sea highway,Suomi NPP,3,140
+2021-12-22,23:15,34.45296,35.84933,0.8,yes,by the sea highway,NOAA-20,13,235
+2021-12-30,00:24,34.45215,35.84576,0.9,yes,by the sea highway,NOAA-20,5,144
+2022-01-10,00:17,34.45226,35.84755,0.4,yes,by the sea highway,NOAA-20,18,201
+2022-02-20,22:50,34.45346,35.85045,0.8,yes,by the sea highway,NOAA-20,15,208
+2022-02-23,22:45,34.45224,35.84642,0.2,yes,by the sea highway,Suomi NPP,6,140
+2022-02-23,23:34,34.45178,35.85099,0.7,yes,by the sea highway,NOAA-20,8,140
+2022-03-23,23:10,34.45301,35.84843,0.7,yes,by the sea highway,NOAA-20,13,211
+2022-03-29,22:57,34.45184,35.8483,0.3,yes,by the sea highway,NOAA-20,4,146
+2022-03-31,23:10,34.42751,35.87772,0.6,yes,elsewhere,Suomi NPP,2,53
+2022-03-31,23:10,34.43113,35.87842,0.6,yes,elsewhere,Suomi NPP,2,53
+2022-04-06,10:35,34.44826,35.85408,1.3,no,elsewhere,Suomi NPP,31,221
+2022-04-10,22:32,34.43307,35.87717,0.6,yes,elsewhere,NOAA-20,2,262
+2022-04-19,23:04,34.45065,35.85021,1.9,yes,by the sea highway,NOAA-20,8,180
+2022-04-19,23:54,34.45214,35.85075,0.5,yes,by the sea highway,Suomi NPP,8,180
+2022-04-23,23:29,34.4523,35.84946,0.9,yes,by the sea highway,NOAA-20,5,148
+2022-04-26,23:22,34.42878,35.87936,0.2,yes,elsewhere,Suomi NPP,5,252
+2022-05-09,23:29,34.45189,35.85017,0.2,yes,by the sea highway,NOAA-20,2,153
+2022-05-12,23:22,34.45245,35.84765,0.2,yes,by the sea highway,Suomi NPP,6,76
+2022-05-17,23:28,34.45228,35.84764,1.0,yes,by the sea highway,Suomi NPP,2,360
+2022-05-23,23:16,34.45118,35.84918,0.3,yes,by the sea highway,Suomi NPP,16,206
+2022-06-04,11:20,34.41103,35.86654,1.1,no,elsewhere,NOAA-20,9,298
+2022-06-04,11:20,34.41128,35.87029,2.1,no,elsewhere,NOAA-20,9,298
+2022-06-06,23:53,34.44984,35.84993,0.4,yes,by the sea highway,Suomi NPP,5,217
+2022-06-14,23:03,34.45372,35.84692,0.6,yes,by the sea highway,Suomi NPP,5,212
+2022-06-21,11:01,34.39198,35.79544,3.1,no,elsewhere,NOAA-20,28,236
+2022-06-21,23:23,34.45343,35.84964,0.6,yes,by the sea highway,NOAA-20,15,208
+2022-06-22,09:51,34.39583,35.84018,3.9,no,elsewhere,Suomi NPP,17,241
+2022-06-22,09:51,34.39448,35.84048,3.6,no,elsewhere,Suomi NPP,17,241
+2022-06-23,11:13,34.45009,35.84824,3.7,no,by the sea highway,Suomi NPP,13,259
+2022-07-05,09:58,34.40133,35.81449,3.4,no,elsewhere,NOAA-20,16,258
+2022-07-05,10:48,34.40113,35.81544,2.9,no,elsewhere,Suomi NPP,16,255
+2022-07-12,22:38,34.43053,35.87466,1.0,yes,elsewhere,Suomi NPP,3,166
+2022-07-15,11:01,34.44584,35.85455,1.9,no,elsewhere,Suomi NPP,20,252
+2022-07-15,11:01,34.44986,35.854,4.4,no,elsewhere,Suomi NPP,20,252
+2022-07-20,23:29,34.45379,35.84723,1.5,yes,by the sea highway,Suomi NPP,9,201
+2022-08-03,23:16,34.45279,35.84782,1.5,yes,by the sea highway,NOAA-20,3,67
+2022-08-11,23:17,34.45209,35.84769,2.9,yes,by the sea highway,Suomi NPP,7,152
+2022-08-14,00:19,34.45067,35.84464,1.9,yes,by the sea highway,Suomi NPP,11,199
+2022-09-04,23:16,34.45083,35.84963,2.2,yes,by the sea highway,NOAA-20,4,222
+2022-09-21,09:46,34.45576,35.85681,16.8,no,elsewhere,Suomi NPP,22,234
+2022-09-21,09:46,34.44893,35.85463,2.2,no,elsewhere,Suomi NPP,22,234
+2022-09-21,09:46,34.44968,35.85508,3.1,no,elsewhere,Suomi NPP,22,234
+2022-09-21,09:46,34.45099,35.86004,3.1,no,elsewhere,Suomi NPP,22,234
+2022-09-21,10:35,34.41442,35.84145,2.8,no,elsewhere,NOAA-20,23,239
+2022-09-21,10:35,34.45556,35.84176,3.1,no,landfill,NOAA-20,23,239
+2022-09-21,10:35,34.45422,35.85496,16.0,no,elsewhere,NOAA-20,23,239
+2022-09-21,10:35,34.45094,35.85572,4.0,no,elsewhere,NOAA-20,23,239
+2022-09-21,10:35,34.43129,35.83871,3.4,no,elsewhere,NOAA-20,23,239
+2022-09-21,11:27,34.45247,35.85772,8.1,no,elsewhere,Suomi NPP,25,238
+2022-09-21,23:48,34.45178,35.8485,2.0,yes,by the sea highway,Suomi NPP,12,192
+2022-09-21,23:48,34.453,35.84706,0.8,yes,by the sea highway,Suomi NPP,12,192
+2022-09-22,10:16,34.45482,35.84132,10.5,no,landfill,NOAA-20,26,237
+2022-09-22,11:08,34.43128,35.82113,3.1,no,elsewhere,Suomi NPP,26,233
+2022-09-22,11:08,34.45523,35.83904,3.8,no,landfill,Suomi NPP,26,233
+2022-09-22,23:29,34.45636,35.84129,1.9,yes,landfill,Suomi NPP,14,209
+2022-10-05,10:24,34.4096,35.82017,8.2,no,elsewhere,Suomi NPP,8,267
+2022-10-06,10:54,34.40284,35.8266,2.9,no,elsewhere,NOAA-20,9,298
+2022-10-11,23:22,34.45252,35.84814,0.7,yes,by the sea highway,NOAA-20,4,95
+2022-10-12,23:03,34.4526,35.84822,1.0,yes,by the sea highway,NOAA-20,5,146
+2022-10-13,22:44,34.451,35.8468,2.0,yes,by the sea highway,NOAA-20,8,150
+2022-10-15,22:58,34.45248,35.85056,1.5,yes,by the sea highway,Suomi NPP,3,144
+2022-10-19,22:32,34.45381,35.84763,0.6,yes,by the sea highway,NOAA-20,4,158
+2022-10-20,23:04,34.45355,35.84914,1.0,yes,by the sea highway,Suomi NPP,12,212
+2022-10-21,22:45,34.44957,35.84702,1.0,yes,by the sea highway,Suomi NPP,4,151
+2022-10-24,23:29,34.45308,35.85144,0.5,yes,by the sea highway,Suomi NPP,2,129
+2022-10-25,23:11,34.45134,35.84851,1.6,yes,by the sea highway,Suomi NPP,2,135
+2022-11-23,23:16,34.45076,35.84651,0.5,yes,by the sea highway,NOAA-20,4,143
+2022-11-28,23:22,34.4662,35.8926,1.0,yes,Deir Ammar power plant,NOAA-20,3,108
+2022-12-02,23:47,34.45177,35.8523,1.3,yes,by the sea highway,NOAA-20,4,135
+2023-01-26,22:27,34.45094,35.84428,0.9,yes,by the sea highway,Suomi NPP,5,127
+2023-01-26,22:27,34.45259,35.84517,1.1,yes,by the sea highway,Suomi NPP,5,127
+2023-01-28,23:30,34.44956,35.84898,0.5,yes,by the sea highway,Suomi NPP,13,169
+2023-02-16,23:22,34.4536,35.84767,0.9,yes,by the sea highway,NOAA-20,6,133
+2023-03-09,23:29,34.45383,35.85364,1.9,yes,by the sea highway,NOAA-20,8,156
+2023-03-10,00:20,34.45176,35.85249,1.1,yes,by the sea highway,Suomi NPP,8,149
+2023-03-10,23:10,34.46412,35.8922,0.8,yes,Deir Ammar power plant,NOAA-20,5,99
+2023-03-10,23:10,34.4647,35.8936,1.2,yes,Deir Ammar power plant,NOAA-20,5,99
+2023-03-11,00:02,34.46508,35.89456,1.0,yes,Deir Ammar power plant,Suomi NPP,6,90
+2023-03-28,23:24,34.46635,35.89302,0.6,yes,Deir Ammar power plant,Suomi NPP,22,207
+2023-04-03,23:12,34.45329,35.84789,0.8,yes,by the sea highway,Suomi NPP,7,137
+2023-04-05,23:23,34.45119,35.8493,0.7,yes,by the sea highway,NOAA-20,17,204
+2023-04-13,23:25,34.46575,35.89349,0.8,yes,Deir Ammar power plant,Suomi NPP,11,195
+2023-04-15,22:47,34.46591,35.89206,0.4,yes,Deir Ammar power plant,Suomi NPP,6,101
+2023-04-15,23:35,34.46584,35.8955,0.9,yes,Deir Ammar power plant,NOAA-20,4,124
+2023-04-16,23:17,34.46429,35.896,0.5,yes,Deir Ammar power plant,NOAA-20,6,108
+2023-04-18,23:31,34.45373,35.84791,0.3,yes,by the sea highway,Suomi NPP,6,148
+2023-04-26,22:40,34.45409,35.84703,0.7,yes,by the sea highway,Suomi NPP,3,186
+2023-04-26,22:40,34.45381,35.85167,0.7,yes,by the sea highway,Suomi NPP,3,186
+2023-04-30,23:54,34.45213,35.84964,1.0,yes,by the sea highway,NOAA-20,6,173
+2023-05-03,22:58,34.45289,35.85135,1.0,yes,by the sea highway,NOAA-20,4,163
+2023-05-03,23:49,34.45238,35.84745,1.0,yes,by the sea highway,Suomi NPP,3,130
+2023-05-03,23:49,34.45214,35.84927,1.2,yes,by the sea highway,Suomi NPP,3,130
+2023-05-05,23:12,34.45184,35.84979,0.6,yes,by the sea highway,Suomi NPP,3,196
+2023-05-08,23:55,34.45001,35.84899,0.5,yes,by the sea highway,Suomi NPP,2,135
+2023-05-08,23:55,34.45414,35.85045,0.4,yes,by the sea highway,Suomi NPP,2,135
+2023-05-11,00:07,34.45192,35.85088,0.3,yes,by the sea highway,NOAA-20,7,54
+2023-05-11,00:07,34.45275,35.84748,0.3,yes,by the sea highway,NOAA-20,7,54
+2023-05-13,00:20,34.45299,35.84931,0.5,yes,by the sea highway,Suomi NPP,14,205
+2023-05-25,22:45,34.45173,35.85113,0.3,yes,by the sea highway,NOAA-20,3,166
+2023-06-07,23:42,34.45237,35.85257,1.3,yes,by the sea highway,NOAA-20,4,76
+2023-06-20,11:27,34.45195,35.84788,3.1,no,by the sea highway,Suomi NPP,16,261
+2023-06-22,00:19,34.45267,35.84833,2.0,yes,by the sea highway,NOAA-20,0,135
+2023-06-29,23:29,34.44981,35.84761,1.2,yes,by the sea highway,NOAA-20,7,225
+2023-07-01,11:21,34.45906,35.88387,1.8,no,elsewhere,Suomi NPP,10,278
+2023-07-01,11:21,34.45997,35.88431,1.2,no,elsewhere,Suomi NPP,10,278
+2023-07-08,00:20,34.4514,35.83367,0.2,yes,elsewhere,NOAA-20,7,247
+2023-07-11,09:53,34.41624,35.86411,4.0,no,elsewhere,Suomi NPP,9,291
+2023-07-13,23:17,34.45181,35.85335,1.5,yes,by the sea highway,Suomi NPP,3,106
+2023-07-14,11:27,34.4113,35.85003,3.7,no,elsewhere,NOAA-20,9,288
+2023-07-15,10:18,34.44642,35.82525,3.9,no,elsewhere,Suomi NPP,12,275
+2023-07-15,10:18,34.44722,35.82294,4.6,no,elsewhere,Suomi NPP,12,275
+2023-07-18,10:11,34.43777,35.90127,7.0,no,elsewhere,NOAA-20,13,261
+2023-07-18,11:02,34.43924,35.9049,9.9,no,elsewhere,Suomi NPP,14,260
+2023-07-18,11:02,34.4383,35.90443,12.9,no,elsewhere,Suomi NPP,14,260
+2023-07-18,11:02,34.43789,35.90055,10.9,no,elsewhere,Suomi NPP,14,260
+2023-07-18,11:02,34.43885,35.90107,16.8,no,elsewhere,Suomi NPP,14,260
+2023-07-20,10:24,34.45337,35.84482,5.4,no,by the sea highway,Suomi NPP,15,261
+2023-08-05,22:46,34.4498,35.85086,1.9,yes,by the sea highway,Suomi NPP,11,229
+2023-08-06,10:05,34.45284,35.85749,2.5,no,elsewhere,Suomi NPP,22,249
+2023-08-06,10:05,34.45159,35.852,2.5,no,by the sea highway,Suomi NPP,22,249
+2023-08-06,10:55,34.45169,35.85314,3.7,no,by the sea highway,NOAA-20,22,249
+2023-08-31,10:36,34.43071,35.90273,3.8,no,elsewhere,Suomi NPP,11,279
+2023-08-31,10:36,34.43401,35.90201,3.8,no,elsewhere,Suomi NPP,11,279
+2023-09-05,10:43,34.42549,35.85588,10.2,no,elsewhere,Suomi NPP,7,297
+2023-09-06,22:46,34.46474,35.89241,1.4,yes,Deir Ammar power plant,Suomi NPP,3,159
+2023-09-06,23:36,34.46561,35.89383,2.6,yes,Deir Ammar power plant,NOAA-20,1,162
+2023-09-06,23:36,34.45161,35.85257,1.5,yes,by the sea highway,NOAA-20,1,162
+2023-09-07,22:27,34.45176,35.85185,2.3,yes,by the sea highway,Suomi NPP,1,117
+2023-09-07,22:27,34.45403,35.84911,3.5,yes,by the sea highway,Suomi NPP,1,117
+2023-09-07,23:17,34.45095,35.85335,1.5,yes,by the sea highway,NOAA-20,1,153
+2023-09-07,23:17,34.46631,35.8953,1.7,yes,Deir Ammar power plant,NOAA-20,1,153
+2023-09-08,22:58,34.46407,35.89169,2.2,yes,Deir Ammar power plant,NOAA-20,1,108
+2023-09-08,23:48,34.46467,35.89189,2.7,yes,Deir Ammar power plant,Suomi NPP,4,66
+2023-09-09,23:30,34.46461,35.89574,2.4,yes,Deir Ammar power plant,Suomi NPP,17,206
+2023-09-10,23:11,34.46627,35.89457,2.1,yes,Deir Ammar power plant,Suomi NPP,10,192
+2023-09-10,23:11,34.45317,35.85064,2.9,yes,by the sea highway,Suomi NPP,10,192
+2023-09-11,00:01,34.46638,35.8959,2.1,yes,Deir Ammar power plant,NOAA-20,9,193
+2023-09-12,10:11,34.41742,35.83909,6.7,no,elsewhere,Suomi NPP,13,338
+2023-09-13,23:04,34.45258,35.85093,1.4,yes,by the sea highway,NOAA-20,3,166
+2023-09-13,23:55,34.45486,35.85158,2.8,yes,by the sea highway,Suomi NPP,3,166
+2023-09-13,23:55,34.4507,35.85015,2.0,yes,by the sea highway,Suomi NPP,3,166
+2023-09-18,23:10,34.45173,35.85082,1.9,yes,by the sea highway,NOAA-20,2,149
+2023-09-20,00:32,34.45055,35.8498,1.9,yes,by the sea highway,NOAA-20,7,177
+2023-09-20,23:23,34.45232,35.85207,2.6,yes,by the sea highway,Suomi NPP,7,141
+2023-09-21,00:13,34.4537,35.85076,2.4,yes,by the sea highway,NOAA-20,3,150
+2023-10-01,23:17,34.46656,35.89559,1.3,yes,Deir Ammar power plant,Suomi NPP,20,202
+2023-10-01,23:17,34.46313,35.89495,0.6,yes,Deir Ammar power plant,Suomi NPP,20,202
+2023-10-05,22:51,34.45343,35.85012,1.2,yes,by the sea highway,NOAA-20,3,162
+2023-10-26,22:57,34.45,35.84954,0.6,yes,by the sea highway,NOAA-20,8,162
+2023-10-26,22:57,34.45215,35.84739,0.8,yes,by the sea highway,NOAA-20,8,162
+2023-11-21,23:10,34.45189,35.84843,1.0,yes,by the sea highway,NOAA-20,4,119
+2023-11-25,22:45,34.45259,35.84642,0.6,yes,by the sea highway,Suomi NPP,17,178
+2023-11-25,22:45,34.45171,35.84613,0.8,yes,by the sea highway,Suomi NPP,17,178
+2023-11-30,23:41,34.451,35.84753,0.8,yes,by the sea highway,NOAA-20,1,135
+2023-12-25,23:23,34.46443,35.89506,1.1,yes,Deir Ammar power plant,Suomi NPP,5,138
+2023-12-29,22:57,34.45261,35.84796,0.5,yes,by the sea highway,NOAA-20,3,146
+2023-12-29,22:57,34.45006,35.84595,0.7,yes,by the sea highway,NOAA-20,3,146
+2024-01-02,22:32,34.45228,35.84412,0.7,yes,by the sea highway,Suomi NPP,6,214
+2024-01-08,23:10,34.4535,35.8505,0.8,yes,by the sea highway,NOAA-20,4,132
+2024-01-15,22:38,34.45043,35.84223,1.1,yes,elsewhere,NOAA-20,11,171
+2024-01-24,23:10,34.45504,35.84669,2.2,yes,by the sea highway,NOAA-20,14,196
+2024-01-26,23:23,34.4664,35.89532,0.8,yes,Deir Ammar power plant,Suomi NPP,7,189
+2024-01-26,23:23,34.4529,35.84907,0.8,yes,by the sea highway,Suomi NPP,7,189
+2024-02-06,23:16,34.45005,35.84837,0.7,yes,by the sea highway,Suomi NPP,11,170
+2024-02-14,23:16,34.45154,35.84877,1.7,yes,by the sea highway,NOAA-20,12,209
+2024-02-19,23:22,34.45438,35.84745,0.7,yes,by the sea highway,NOAA-20,2,129
+2024-02-21,22:45,34.45387,35.84875,0.8,yes,by the sea highway,NOAA-20,4,35
+2024-02-21,23:35,34.45205,35.84863,1.9,yes,by the sea highway,Suomi NPP,3,18
+2024-02-28,23:54,34.45297,35.84756,0.7,yes,by the sea highway,NOAA-20,3,56
+2024-02-29,22:45,34.45128,35.84843,0.3,yes,by the sea highway,Suomi NPP,2,90
+2024-03-09,22:26,34.44983,35.84599,0.8,yes,by the sea highway,NOAA-20,15,193
+2024-03-15,00:12,34.44846,35.84739,0.5,yes,by the sea highway,NOAA-20,11,184
+2024-03-15,00:12,34.44945,35.84607,0.3,yes,by the sea highway,NOAA-20,11,184
+2024-03-19,23:29,34.44997,35.85442,0.2,yes,elsewhere,Suomi NPP,23,193
+2024-03-20,23:10,34.45127,35.84985,0.4,yes,by the sea highway,Suomi NPP,18,204
+2024-03-30,00:15,34.45137,35.84699,0.3,yes,by the sea highway,NOAA-20,3,135
+2024-04-05,23:10,34.45247,35.84649,0.3,yes,by the sea highway,Suomi NPP,5,222
+2024-04-06,22:51,34.4516,35.89656,1.0,yes,elsewhere,Suomi NPP,9,154
+2024-04-06,22:51,34.45127,35.84748,1.0,yes,by the sea highway,Suomi NPP,9,154
+2024-04-06,22:51,34.45298,35.84774,0.7,yes,by the sea highway,Suomi NPP,9,154
+2024-04-06,22:51,34.44891,35.89694,0.7,yes,elsewhere,Suomi NPP,9,154
+2024-04-06,23:16,34.45121,35.89534,1.4,yes,elsewhere,NOAA-20,10,161
+2024-04-07,00:32,34.4507,35.85268,2.3,yes,by the sea highway,Suomi NPP,9,162
+2024-07-09,09:51,34.44604,35.83506,3.5,no,elsewhere,NOAA-20,13,275
+2024-07-18,10:22,34.42171,35.85487,1.2,no,elsewhere,NOAA-20,15,260
+2024-07-19,10:03,34.44756,35.8856,10.2,no,elsewhere,NOAA-20,21,252
+2024-07-19,11:20,34.4509,35.88553,5.9,no,elsewhere,Suomi NPP,22,251
+2024-07-19,11:20,34.45115,35.88942,7.4,no,elsewhere,Suomi NPP,22,251
+2024-08-11,23:34,34.42902,35.838,1.8,yes,elsewhere,NOAA-20,5,184
+2024-08-13,10:35,34.4191,35.83285,8.2,no,elsewhere,NOAA-20,16,256
+2024-08-20,11:20,34.42886,35.84892,1.0,no,elsewhere,Suomi NPP,13,267
+2024-08-26,23:53,34.44944,35.8479,2.7,yes,by the sea highway,NOAA-20,4,85
+2024-08-30,23:54,34.45199,35.85294,2.2,yes,by the sea highway,Suomi NPP,16,204
+2024-08-31,11:13,34.4588,35.87082,1.9,no,elsewhere,Suomi NPP,25,237
+2024-10-02,09:56,34.42956,35.85483,1.6,no,elsewhere,NOAA-20,24,228
+2024-10-04,10:35,34.4634,35.90431,1.8,no,Deir Ammar power plant,Suomi NPP,7,327
+2024-10-04,10:59,34.46584,35.90482,1.1,no,Deir Ammar power plant,NOAA-20,7,327
+2024-10-13,23:28,34.4646,35.89518,1.0,yes,Deir Ammar power plant,Suomi NPP,5,184
+2024-10-25,23:27,34.4653,35.89331,0.6,yes,Deir Ammar power plant,NOAA-20,3,117
+2024-10-29,23:28,34.46446,35.89325,0.6,yes,Deir Ammar power plant,Suomi NPP,4,169
+2024-10-30,23:33,34.46581,35.8918,0.6,yes,Deir Ammar power plant,NOAA-20,2,105
+2024-10-31,23:15,34.46633,35.89338,1.4,yes,Deir Ammar power plant,NOAA-20,5,136
+2024-11-04,23:40,34.4664,35.89371,1.6,yes,Deir Ammar power plant,NOAA-20,5,131
+2024-11-09,23:46,34.42979,35.88322,0.9,yes,elsewhere,NOAA-20,6,129
+2024-11-13,00:05,34.4538,35.85169,0.5,yes,by the sea highway,Suomi NPP,1,117
+2024-11-16,23:14,34.46571,35.89325,1.1,yes,Deir Ammar power plant,NOAA-20,7,143
+2024-11-18,23:53,34.4504,35.85355,1.8,yes,by the sea highway,Suomi NPP,19,201
+2024-11-19,00:17,34.45367,35.85317,1.4,yes,by the sea highway,NOAA-20,21,211
+2024-11-19,23:34,34.45363,35.85431,0.9,yes,elsewhere,Suomi NPP,0,90
+2024-11-19,23:58,34.45134,35.85291,1.1,yes,by the sea highway,NOAA-20,0,90
+2024-11-21,10:59,34.45013,35.84879,3.2,no,by the sea highway,NOAA-20,16,230
+2024-11-21,23:21,34.46561,35.89274,0.7,yes,Deir Ammar power plant,NOAA-20,2,131
+2025-01-26,10:21,34.40009,35.80819,2.4,no,elsewhere,NOAA-20,1,270
+2025-03-08,23:14,34.4293,35.87725,0.8,yes,elsewhere,NOAA-20,2,139
+2025-03-12,23:16,34.44236,35.89986,0.2,yes,elsewhere,Suomi NPP,0,180
+2025-03-12,23:16,34.43996,35.897,0.3,yes,elsewhere,Suomi NPP,0,180
+2025-03-15,22:43,34.44967,35.89799,0.5,yes,elsewhere,NOAA-20,1,180
+2025-04-09,23:14,34.45208,35.89891,1.3,yes,elsewhere,NOAA-20,27,210
+2025-04-09,23:14,34.44864,35.89837,2.0,yes,elsewhere,NOAA-20,27,210
+2025-04-19,23:27,34.46418,35.89387,0.5,yes,Deir Ammar power plant,NOAA-20,1,158
+2025-05-05,23:27,34.46415,35.89426,0.4,yes,Deir Ammar power plant,NOAA-20,13,187
+2025-05-14,11:14,34.43856,35.82117,10.2,no,elsewhere,Suomi NPP,29,229
+2025-05-14,11:37,34.43562,35.82506,6.3,no,elsewhere,NOAA-20,29,229
+2025-05-14,11:37,34.43736,35.82232,10.2,no,elsewhere,NOAA-20,29,229
+2025-06-02,22:40,34.46518,35.89291,1.2,yes,Deir Ammar power plant,Suomi NPP,9,202
+2025-06-21,00:05,34.45276,35.84938,0.7,yes,by the sea highway,NOAA-20,2,180
+2025-06-22,11:06,34.45675,35.87518,3.0,no,elsewhere,NOAA-20,12,266
+2025-06-22,11:06,34.45666,35.87308,5.0,no,elsewhere,NOAA-20,12,266
+2025-06-26,00:11,34.45309,35.84827,0.3,yes,by the sea highway,NOAA-20,1,135
+2025-07-01,11:15,34.44805,35.84587,3.4,no,elsewhere,Suomi NPP,10,278
+2025-07-08,23:28,34.46561,35.89478,1.3,yes,Deir Ammar power plant,NOAA-20,6,206
+2025-07-13,23:12,34.45224,35.84973,2.0,yes,by the sea highway,Suomi NPP,4,246
+2025-07-13,23:34,34.45339,35.85281,2.5,yes,by the sea highway,NOAA-20,4,246
+2025-07-19,23:22,34.46611,35.89498,2.0,yes,Deir Ammar power plant,NOAA-20,7,204
+2025-08-16,10:35,34.45443,35.85571,7.8,no,elsewhere,NOAA-20,23,251
+2025-09-10,23:28,34.44299,35.88041,0.8,yes,elsewhere,NOAA-20,1,117
+2025-10-20,00:16,34.45104,35.85115,3.6,yes,by the sea highway,Suomi NPP,10,184
+2025-11-30,23:10,34.46635,35.89164,1.7,yes,Deir Ammar power plant,NOAA-20,17,185
+2026-01-09,23:39,34.45199,35.85234,0.8,yes,by the sea highway,Suomi NPP,20,221
+2026-01-10,23:22,34.45295,35.8529,1.1,yes,by the sea highway,Suomi NPP,18,201
+2026-01-10,23:41,34.45179,35.85156,2.6,yes,by the sea highway,NOAA-20,18,201
+2026-03-06,10:30,34.42326,35.88539,2.8,no,elsewhere,Suomi NPP,8,313
+2026-03-26,23:37,34.4507,35.85166,0.6,yes,by the sea highway,NOAA-20,16,171
+2026-04-07,22:52,34.45702,35.85396,2.6,yes,elsewhere,Suomi NPP,12,163
+2026-04-10,23:56,34.45085,35.853,0.6,yes,by the sea highway,NOAA-20,18,202
+2026-05-05,22:48,34.4512,35.85097,0.8,yes,by the sea highway,NOAA-20,10,143
+2026-06-24,11:13,34.40275,35.84618,3.3,no,elsewhere,Suomi NPP,22,239
+2026-06-24,11:13,34.40683,35.84565,2.9,no,elsewhere,Suomi NPP,22,239
+2026-06-24,23:33,34.46616,35.89237,1.2,yes,Deir Ammar power plant,Suomi NPP,5,212
+2026-06-25,23:33,34.46412,35.8959,0.9,yes,Deir Ammar power plant,NOAA-20,5,198
+2026-06-30,23:39,34.46385,35.89394,1.4,yes,Deir Ammar power plant,NOAA-20,3,157
+2026-07-24,10:11,34.44722,35.85567,4.8,no,elsewhere,Suomi NPP,24,238
+2026-07-24,10:28,34.44946,35.85613,20.3,no,elsewhere,NOAA-20,24,238
+2026-07-25,00:11,34.40153,35.80558,6.1,yes,elsewhere,Suomi NPP,21,220
+2026-07-27,23:16,34.45056,35.84551,5.1,yes,by the sea highway,Suomi NPP,1,146
+2026-07-27,23:33,34.44932,35.84706,5.8,yes,by the sea highway,NOAA-20,1,146
+2026-08-10,11:32,34.40128,35.81229,1.1,no,elsewhere,Suomi NPP,12,262
+2026-08-28,11:13,34.4283,35.86965,2.6,no,elsewhere,NOAA-20,13,250
+2026-09-23,23:29,34.45393,35.85217,1.3,yes,by the sea highway,Suomi NPP,9,188
+2026-10-03,00:01,34.45302,35.85151,3.4,yes,by the sea highway,Suomi NPP,5,191
+2026-10-21,23:24,34.45139,35.85113,0.3,yes,by the sea highway,NOAA-20,2,145
