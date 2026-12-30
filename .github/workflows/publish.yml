@@ -19,8 +19,12 @@ jobs:
       contents: write
     outputs:
       publish: ${{ steps.decide.outputs.publish }}
+      alerts: ${{ steps.update.outputs.alerts }}
     steps:
+      # The newest state, not the commit that started this: the list of alerts already
+      # sent may have grown since, and nobody should get one twice.
       - uses: actions/checkout@v7.0.1
+        with: { ref: main }
       - uses: astral-sh/setup-uv@v10.4.2
       - uses: pnpm/action-setup@v6.1.1
       - uses: actions/setup-node@v7.2.0
@@ -55,9 +59,9 @@ jobs:
       - run: pnpm install --frozen-lockfile && pnpm build
       - uses: actions/upload-pages-artifact@v5.0.1
         with: { path: dist }
-      # The results are saved here once a week. It also keeps GitHub from switching
+      # The results are saved here once a week, and before every alert. It also keeps GitHub from switching
       # off the daily run, which it does after 60 days without a commit.
-      - if: steps.update.outcome == 'success' && steps.sky.outputs.cache-hit != 'true'
+      - if: steps.update.outcome == 'success' && (steps.sky.outputs.cache-hit != 'true' || steps.update.outputs.alerts != '')
         run: |
           git config user.name 'github-actions[bot]'
           git config user.email '41898282+github-actions[bot]@users.noreply.github.com'
@@ -78,3 +82,17 @@ jobs:
     steps:
       - id: pages
         uses: actions/deploy-pages@v5.0.1
+  # After publishing, so that the links and pictures in the messages work.
+  send:
+    needs: [update, publish]
+    if: ${{ needs.update.outputs.alerts != '' }}
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v7.0.1
+        with: { ref: main }
+      - run: python3 scripts/send.py $ALERTS
+        env:
+          ALERTS: ${{ needs.update.outputs.alerts }}
+          TELEGRAM_BOT_TOKEN: ${{ secrets.TELEGRAM_BOT_TOKEN }}
+          TELEGRAM_CHANNEL: ${{ vars.TELEGRAM_CHANNEL }}
+          RESEND_API_KEY: ${{ secrets.RESEND_API_KEY }}

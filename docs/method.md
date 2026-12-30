@@ -60,6 +60,12 @@ The median of clear summer pictures from the last three years, each compared wit
 
 Each built-up place is ranked from 0 to 100 on four things: how much is built around it, surface heat, lack of green within 150 m, and how much burning was seen nearby since 2023. The score is their plain average. The four weigh the same because we have no reason yet to say one matters more. Suggestions are at least 800 m apart.
 
+## Alerts
+
+- **Brown water:** at least 3 hectares on a clear picture. Two to five days a year so far. Clouds hide many days, so silence doesn't mean clean water. It arrives after the satellite's picture is published, not while it happens.
+- **Heat:** any hot spot except around the Deir Ammar power plant, where heat is normal. 14 to 46 days a year since 2023. It may be a fire, burning waste or something else hot. This is not a fire alarm: we look once a day, so it can arrive a day late.
+- **Heavy rain:** at least 20 mm forecast for tomorrow by [Open-Meteo](https://open-meteo.com), and no such alert in the three days before. About six times a year. Rain is only a hint of brown water: of 13 such days with a clear picture soon after, 5 were clearly cloudy and 2 brown.
+
 ## Mistakes we caught
 
 - Six pictures from early 2025 say in their own label that a brightness correction is still needed, when it was already done. Doing it twice made the sea black and 2025 look 12 points greener. The code now checks the numbers instead of trusting the label.

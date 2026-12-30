@@ -13,4 +13,5 @@ run nights.py SNPP
 run nights.py NOAA20 2026
 run analyse.py
 run export.py
+run alerts.py
 uv run pytest -q

@@ -24,6 +24,7 @@ PAGE = """<!doctype html>
     <link rel="icon" href="/favicon.svg" type="image/svg+xml" />
     <link rel="icon" href="/favicon.ico" sizes="32x32" />
     <link rel="apple-touch-icon" href="/apple-touch-icon.png" />
+    <link vite-ignore rel="alternate" type="application/atom+xml" title="{name}" href="{site}data/alerts/{lang}.xml" />
     <meta property="og:type" content="website" />
     <meta property="og:title" content="{title}" />
     <meta property="og:description" content="{text}" />
@@ -44,5 +45,5 @@ for lang, (name, text, word) in WORDS.items():
         path = ("ar/" if lang == "ar" else "") + page
         out = ROOT / path / "index.html"
         out.parent.mkdir(parents=True, exist_ok=True)
-        out.write_text(PAGE.format(lang=lang, dir="rtl" if lang == "ar" else "ltr", title=f"{word} | {name}" if page else name, text=text,
+        out.write_text(PAGE.format(lang=lang, name=name, dir="rtl" if lang == "ar" else "ltr", title=f"{word} | {name}" if page else name, text=text,
                                    site=SITE, path=path, en=page, ar="ar/" + page, script=script))

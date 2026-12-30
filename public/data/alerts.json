@@ -1,0 +1,401 @@
+[
+ {
+  "id": "sea-2026-12-30",
+  "kind": "sea",
+  "date": "2026-12-30",
+  "link": {
+   "en": "https://eye.tripolilabs.com/map/#sea",
+   "ar": "https://eye.tripolilabs.com/ar/map/#sea"
+  },
+  "title": {
+   "en": "Brown water in the sea: 109 hectares",
+   "ar": "مياه بنّية في البحر: 109 هكتارات"
+  },
+  "text": {
+   "en": "Seen from space on 30 December 2026, near the mouth of the Abou Ali river and near Bahsas. The colour can't tell us what is in the water.",
+   "ar": "رُصدت من الفضاء في 30 كانون الأول 2026، قرب مصبّ نهر أبو علي وقرب البحصاص. لا يكفي اللون لنعرف ما الذي في المياه."
+  },
+  "made": "2026-12-30T15:00:00Z",
+  "image": "https://eye.tripolilabs.com/data/alerts/sea-2026-12-30.jpg"
+ },
+ {
+  "id": "fire-2026-10-21",
+  "kind": "fire",
+  "date": "2026-10-21",
+  "link": {
+   "en": "https://eye.tripolilabs.com/map/#fires",
+   "ar": "https://eye.tripolilabs.com/ar/map/#fires"
+  },
+  "title": {
+   "en": "Heat seen by the sea highway",
+   "ar": "حرارة قرب الأوتوستراد البحري"
+  },
+  "text": {
+   "en": "A satellite saw something very hot there on 21 October 2026, at night. It may be a fire. The satellite can't tell us what is burning, and the place can be a few hundred metres off.",
+   "ar": "رصد قمر صناعي حرارة عالية هناك في 21 تشرين الأول 2026، ليلًا. قد يكون حريقًا. لا يستطيع القمر أن يحدّد ما الذي يحترق، وقد يبعد المكان الفعلي بضع مئات الأمتار."
+  },
+  "made": "2026-10-21T15:00:00Z",
+  "image": "https://eye.tripolilabs.com/data/alerts/fire-2026-10-21.jpg"
+ },
+ {
+  "id": "fire-2026-10-03",
+  "kind": "fire",
+  "date": "2026-10-03",
+  "link": {
+   "en": "https://eye.tripolilabs.com/map/#fires",
+   "ar": "https://eye.tripolilabs.com/ar/map/#fires"
+  },
+  "title": {
+   "en": "Heat seen by the sea highway",
+   "ar": "حرارة قرب الأوتوستراد البحري"
+  },
+  "text": {
+   "en": "A satellite saw something very hot there on 3 October 2026, at night. It may be a fire. The satellite can't tell us what is burning, and the place can be a few hundred metres off.",
+   "ar": "رصد قمر صناعي حرارة عالية هناك في 3 تشرين الأول 2026، ليلًا. قد يكون حريقًا. لا يستطيع القمر أن يحدّد ما الذي يحترق، وقد يبعد المكان الفعلي بضع مئات الأمتار."
+  },
+  "made": "2026-10-03T15:00:00Z",
+  "image": "https://eye.tripolilabs.com/data/alerts/fire-2026-10-03.jpg"
+ },
+ {
+  "id": "fire-2026-09-23",
+  "kind": "fire",
+  "date": "2026-09-23",
+  "link": {
+   "en": "https://eye.tripolilabs.com/map/#fires",
+   "ar": "https://eye.tripolilabs.com/ar/map/#fires"
+  },
+  "title": {
+   "en": "Heat seen by the sea highway",
+   "ar": "حرارة قرب الأوتوستراد البحري"
+  },
+  "text": {
+   "en": "A satellite saw something very hot there on 23 September 2026, at night. It may be a fire. The satellite can't tell us what is burning, and the place can be a few hundred metres off.",
+   "ar": "رصد قمر صناعي حرارة عالية هناك في 23 أيلول 2026، ليلًا. قد يكون حريقًا. لا يستطيع القمر أن يحدّد ما الذي يحترق، وقد يبعد المكان الفعلي بضع مئات الأمتار."
+  },
+  "made": "2026-09-23T15:00:00Z",
+  "image": "https://eye.tripolilabs.com/data/alerts/fire-2026-09-23.jpg"
+ },
+ {
+  "id": "fire-2026-08-28",
+  "kind": "fire",
+  "date": "2026-08-28",
+  "link": {
+   "en": "https://eye.tripolilabs.com/map/#fires",
+   "ar": "https://eye.tripolilabs.com/ar/map/#fires"
+  },
+  "title": {
+   "en": "Heat seen near Qobbeh",
+   "ar": "حرارة قرب القبة"
+  },
+  "text": {
+   "en": "A satellite saw something very hot there on 28 August 2026. It may be a fire. The satellite can't tell us what is burning, and the place can be a few hundred metres off.",
+   "ar": "رصد قمر صناعي حرارة عالية هناك في 28 آب 2026. قد يكون حريقًا. لا يستطيع القمر أن يحدّد ما الذي يحترق، وقد يبعد المكان الفعلي بضع مئات الأمتار."
+  },
+  "made": "2026-08-28T15:00:00Z",
+  "image": "https://eye.tripolilabs.com/data/alerts/fire-2026-08-28.jpg"
+ },
+ {
+  "id": "fire-2026-08-10",
+  "kind": "fire",
+  "date": "2026-08-10",
+  "link": {
+   "en": "https://eye.tripolilabs.com/map/#fires",
+   "ar": "https://eye.tripolilabs.com/ar/map/#fires"
+  },
+  "title": {
+   "en": "Heat seen near Bahsas",
+   "ar": "حرارة قرب البحصاص"
+  },
+  "text": {
+   "en": "A satellite saw something very hot there on 10 August 2026. It may be a fire. The satellite can't tell us what is burning, and the place can be a few hundred metres off.",
+   "ar": "رصد قمر صناعي حرارة عالية هناك في 10 آب 2026. قد يكون حريقًا. لا يستطيع القمر أن يحدّد ما الذي يحترق، وقد يبعد المكان الفعلي بضع مئات الأمتار."
+  },
+  "made": "2026-08-10T15:00:00Z",
+  "image": "https://eye.tripolilabs.com/data/alerts/fire-2026-08-10.jpg"
+ },
+ {
+  "id": "fire-2026-07-27",
+  "kind": "fire",
+  "date": "2026-07-27",
+  "link": {
+   "en": "https://eye.tripolilabs.com/map/#fires",
+   "ar": "https://eye.tripolilabs.com/ar/map/#fires"
+  },
+  "title": {
+   "en": "Heat seen by the sea highway",
+   "ar": "حرارة قرب الأوتوستراد البحري"
+  },
+  "text": {
+   "en": "A satellite saw something very hot there on 27 July 2026, at night. It may be a fire. The satellite can't tell us what is burning, and the place can be a few hundred metres off.",
+   "ar": "رصد قمر صناعي حرارة عالية هناك في 27 تموز 2026، ليلًا. قد يكون حريقًا. لا يستطيع القمر أن يحدّد ما الذي يحترق، وقد يبعد المكان الفعلي بضع مئات الأمتار."
+  },
+  "made": "2026-07-27T15:00:00Z",
+  "image": "https://eye.tripolilabs.com/data/alerts/fire-2026-07-27.jpg"
+ },
+ {
+  "id": "fire-2026-07-25",
+  "kind": "fire",
+  "date": "2026-07-25",
+  "link": {
+   "en": "https://eye.tripolilabs.com/map/#fires",
+   "ar": "https://eye.tripolilabs.com/ar/map/#fires"
+  },
+  "title": {
+   "en": "Heat seen near Bahsas",
+   "ar": "حرارة قرب البحصاص"
+  },
+  "text": {
+   "en": "A satellite saw something very hot there on 25 July 2026, at night. It may be a fire. The satellite can't tell us what is burning, and the place can be a few hundred metres off.",
+   "ar": "رصد قمر صناعي حرارة عالية هناك في 25 تموز 2026، ليلًا. قد يكون حريقًا. لا يستطيع القمر أن يحدّد ما الذي يحترق، وقد يبعد المكان الفعلي بضع مئات الأمتار."
+  },
+  "made": "2026-07-25T15:00:00Z",
+  "image": "https://eye.tripolilabs.com/data/alerts/fire-2026-07-25.jpg"
+ },
+ {
+  "id": "fire-2026-07-24",
+  "kind": "fire",
+  "date": "2026-07-24",
+  "link": {
+   "en": "https://eye.tripolilabs.com/map/#fires",
+   "ar": "https://eye.tripolilabs.com/ar/map/#fires"
+  },
+  "title": {
+   "en": "Heat seen near Jabal Mohsen",
+   "ar": "حرارة قرب جبل محسن"
+  },
+  "text": {
+   "en": "A satellite saw something very hot there on 24 July 2026. It may be a fire. The satellite can't tell us what is burning, and the place can be a few hundred metres off.",
+   "ar": "رصد قمر صناعي حرارة عالية هناك في 24 تموز 2026. قد يكون حريقًا. لا يستطيع القمر أن يحدّد ما الذي يحترق، وقد يبعد المكان الفعلي بضع مئات الأمتار."
+  },
+  "made": "2026-07-24T15:00:00Z",
+  "image": "https://eye.tripolilabs.com/data/alerts/fire-2026-07-24.jpg"
+ },
+ {
+  "id": "fire-2026-06-24",
+  "kind": "fire",
+  "date": "2026-06-24",
+  "link": {
+   "en": "https://eye.tripolilabs.com/map/#fires",
+   "ar": "https://eye.tripolilabs.com/ar/map/#fires"
+  },
+  "title": {
+   "en": "Heat seen near Abou Samra",
+   "ar": "حرارة قرب أبي سمراء"
+  },
+  "text": {
+   "en": "A satellite saw something very hot there on 24 June 2026. It may be a fire. The satellite can't tell us what is burning, and the place can be a few hundred metres off.",
+   "ar": "رصد قمر صناعي حرارة عالية هناك في 24 حزيران 2026. قد يكون حريقًا. لا يستطيع القمر أن يحدّد ما الذي يحترق، وقد يبعد المكان الفعلي بضع مئات الأمتار."
+  },
+  "made": "2026-06-24T15:00:00Z",
+  "image": "https://eye.tripolilabs.com/data/alerts/fire-2026-06-24.jpg"
+ },
+ {
+  "id": "fire-2026-05-05",
+  "kind": "fire",
+  "date": "2026-05-05",
+  "link": {
+   "en": "https://eye.tripolilabs.com/map/#fires",
+   "ar": "https://eye.tripolilabs.com/ar/map/#fires"
+  },
+  "title": {
+   "en": "Heat seen by the sea highway",
+   "ar": "حرارة قرب الأوتوستراد البحري"
+  },
+  "text": {
+   "en": "A satellite saw something very hot there on 5 May 2026, at night. It may be a fire. The satellite can't tell us what is burning, and the place can be a few hundred metres off.",
+   "ar": "رصد قمر صناعي حرارة عالية هناك في 5 أيار 2026، ليلًا. قد يكون حريقًا. لا يستطيع القمر أن يحدّد ما الذي يحترق، وقد يبعد المكان الفعلي بضع مئات الأمتار."
+  },
+  "made": "2026-05-05T15:00:00Z",
+  "image": "https://eye.tripolilabs.com/data/alerts/fire-2026-05-05.jpg"
+ },
+ {
+  "id": "sea-2026-04-19",
+  "kind": "sea",
+  "date": "2026-04-19",
+  "link": {
+   "en": "https://eye.tripolilabs.com/map/#sea",
+   "ar": "https://eye.tripolilabs.com/ar/map/#sea"
+  },
+  "title": {
+   "en": "Brown water in the sea: 7 hectares",
+   "ar": "مياه بنّية في البحر: 7 هكتارات"
+  },
+  "text": {
+   "en": "Seen from space on 19 April 2026, near the mouth of the Abou Ali river. The colour can't tell us what is in the water.",
+   "ar": "رُصدت من الفضاء في 19 نيسان 2026، قرب مصبّ نهر أبو علي. لا يكفي اللون لنعرف ما الذي في المياه."
+  },
+  "made": "2026-04-19T15:00:00Z",
+  "image": "https://eye.tripolilabs.com/data/alerts/sea-2026-04-19.jpg"
+ },
+ {
+  "id": "fire-2026-04-10",
+  "kind": "fire",
+  "date": "2026-04-10",
+  "link": {
+   "en": "https://eye.tripolilabs.com/map/#fires",
+   "ar": "https://eye.tripolilabs.com/ar/map/#fires"
+  },
+  "title": {
+   "en": "Heat seen by the sea highway",
+   "ar": "حرارة قرب الأوتوستراد البحري"
+  },
+  "text": {
+   "en": "A satellite saw something very hot there on 10 April 2026, at night. It may be a fire. The satellite can't tell us what is burning, and the place can be a few hundred metres off.",
+   "ar": "رصد قمر صناعي حرارة عالية هناك في 10 نيسان 2026، ليلًا. قد يكون حريقًا. لا يستطيع القمر أن يحدّد ما الذي يحترق، وقد يبعد المكان الفعلي بضع مئات الأمتار."
+  },
+  "made": "2026-04-10T15:00:00Z",
+  "image": "https://eye.tripolilabs.com/data/alerts/fire-2026-04-10.jpg"
+ },
+ {
+  "id": "fire-2026-04-07",
+  "kind": "fire",
+  "date": "2026-04-07",
+  "link": {
+   "en": "https://eye.tripolilabs.com/map/#fires",
+   "ar": "https://eye.tripolilabs.com/ar/map/#fires"
+  },
+  "title": {
+   "en": "Heat seen near Beddaoui",
+   "ar": "حرارة قرب البداوي"
+  },
+  "text": {
+   "en": "A satellite saw something very hot there on 7 April 2026, at night. It may be a fire. The satellite can't tell us what is burning, and the place can be a few hundred metres off.",
+   "ar": "رصد قمر صناعي حرارة عالية هناك في 7 نيسان 2026، ليلًا. قد يكون حريقًا. لا يستطيع القمر أن يحدّد ما الذي يحترق، وقد يبعد المكان الفعلي بضع مئات الأمتار."
+  },
+  "made": "2026-04-07T15:00:00Z",
+  "image": "https://eye.tripolilabs.com/data/alerts/fire-2026-04-07.jpg"
+ },
+ {
+  "id": "fire-2026-03-26",
+  "kind": "fire",
+  "date": "2026-03-26",
+  "link": {
+   "en": "https://eye.tripolilabs.com/map/#fires",
+   "ar": "https://eye.tripolilabs.com/ar/map/#fires"
+  },
+  "title": {
+   "en": "Heat seen by the sea highway",
+   "ar": "حرارة قرب الأوتوستراد البحري"
+  },
+  "text": {
+   "en": "A satellite saw something very hot there on 26 March 2026, at night. It may be a fire. The satellite can't tell us what is burning, and the place can be a few hundred metres off.",
+   "ar": "رصد قمر صناعي حرارة عالية هناك في 26 آذار 2026، ليلًا. قد يكون حريقًا. لا يستطيع القمر أن يحدّد ما الذي يحترق، وقد يبعد المكان الفعلي بضع مئات الأمتار."
+  },
+  "made": "2026-03-26T15:00:00Z",
+  "image": "https://eye.tripolilabs.com/data/alerts/fire-2026-03-26.jpg"
+ },
+ {
+  "id": "sea-2026-03-10",
+  "kind": "sea",
+  "date": "2026-03-10",
+  "link": {
+   "en": "https://eye.tripolilabs.com/map/#sea",
+   "ar": "https://eye.tripolilabs.com/ar/map/#sea"
+  },
+  "title": {
+   "en": "Brown water in the sea: 5 hectares",
+   "ar": "مياه بنّية في البحر: 5 هكتارات"
+  },
+  "text": {
+   "en": "Seen from space on 10 March 2026. The colour can't tell us what is in the water.",
+   "ar": "رُصدت من الفضاء في 10 آذار 2026. لا يكفي اللون لنعرف ما الذي في المياه."
+  },
+  "made": "2026-03-10T15:00:00Z",
+  "image": "https://eye.tripolilabs.com/data/alerts/sea-2026-03-10.jpg"
+ },
+ {
+  "id": "fire-2026-03-06",
+  "kind": "fire",
+  "date": "2026-03-06",
+  "link": {
+   "en": "https://eye.tripolilabs.com/map/#fires",
+   "ar": "https://eye.tripolilabs.com/ar/map/#fires"
+  },
+  "title": {
+   "en": "Heat seen near Qobbeh",
+   "ar": "حرارة قرب القبة"
+  },
+  "text": {
+   "en": "A satellite saw something very hot there on 6 March 2026. It may be a fire. The satellite can't tell us what is burning, and the place can be a few hundred metres off.",
+   "ar": "رصد قمر صناعي حرارة عالية هناك في 6 آذار 2026. قد يكون حريقًا. لا يستطيع القمر أن يحدّد ما الذي يحترق، وقد يبعد المكان الفعلي بضع مئات الأمتار."
+  },
+  "made": "2026-03-06T15:00:00Z",
+  "image": "https://eye.tripolilabs.com/data/alerts/fire-2026-03-06.jpg"
+ },
+ {
+  "id": "fire-2026-01-10",
+  "kind": "fire",
+  "date": "2026-01-10",
+  "link": {
+   "en": "https://eye.tripolilabs.com/map/#fires",
+   "ar": "https://eye.tripolilabs.com/ar/map/#fires"
+  },
+  "title": {
+   "en": "Heat seen by the sea highway",
+   "ar": "حرارة قرب الأوتوستراد البحري"
+  },
+  "text": {
+   "en": "A satellite saw something very hot there on 10 January 2026, at night. It may be a fire. The satellite can't tell us what is burning, and the place can be a few hundred metres off.",
+   "ar": "رصد قمر صناعي حرارة عالية هناك في 10 كانون الثاني 2026، ليلًا. قد يكون حريقًا. لا يستطيع القمر أن يحدّد ما الذي يحترق، وقد يبعد المكان الفعلي بضع مئات الأمتار."
+  },
+  "made": "2026-01-10T15:00:00Z",
+  "image": "https://eye.tripolilabs.com/data/alerts/fire-2026-01-10.jpg"
+ },
+ {
+  "id": "fire-2026-01-09",
+  "kind": "fire",
+  "date": "2026-01-09",
+  "link": {
+   "en": "https://eye.tripolilabs.com/map/#fires",
+   "ar": "https://eye.tripolilabs.com/ar/map/#fires"
+  },
+  "title": {
+   "en": "Heat seen by the sea highway",
+   "ar": "حرارة قرب الأوتوستراد البحري"
+  },
+  "text": {
+   "en": "A satellite saw something very hot there on 9 January 2026, at night. It may be a fire. The satellite can't tell us what is burning, and the place can be a few hundred metres off.",
+   "ar": "رصد قمر صناعي حرارة عالية هناك في 9 كانون الثاني 2026، ليلًا. قد يكون حريقًا. لا يستطيع القمر أن يحدّد ما الذي يحترق، وقد يبعد المكان الفعلي بضع مئات الأمتار."
+  },
+  "made": "2026-01-09T15:00:00Z",
+  "image": "https://eye.tripolilabs.com/data/alerts/fire-2026-01-09.jpg"
+ },
+ {
+  "id": "sea-2026-01-06",
+  "kind": "sea",
+  "date": "2026-01-06",
+  "link": {
+   "en": "https://eye.tripolilabs.com/map/#sea",
+   "ar": "https://eye.tripolilabs.com/ar/map/#sea"
+  },
+  "title": {
+   "en": "Brown water in the sea: 3 hectares",
+   "ar": "مياه بنّية في البحر: 3 هكتارات"
+  },
+  "text": {
+   "en": "Seen from space on 6 January 2026, near the mouth of the Abou Ali river. The colour can't tell us what is in the water.",
+   "ar": "رُصدت من الفضاء في 6 كانون الثاني 2026، قرب مصبّ نهر أبو علي. لا يكفي اللون لنعرف ما الذي في المياه."
+  },
+  "made": "2026-01-06T15:00:00Z",
+  "image": "https://eye.tripolilabs.com/data/alerts/sea-2026-01-06.jpg"
+ },
+ {
+  "id": "sea-2025-12-30",
+  "kind": "sea",
+  "date": "2025-12-30",
+  "link": {
+   "en": "https://eye.tripolilabs.com/map/#sea",
+   "ar": "https://eye.tripolilabs.com/ar/map/#sea"
+  },
+  "title": {
+   "en": "Brown water in the sea: 5 hectares",
+   "ar": "مياه بنّية في البحر: 5 هكتارات"
+  },
+  "text": {
+   "en": "Seen from space on 30 December 2025, near the mouth of the Abou Ali river. The colour can't tell us what is in the water.",
+   "ar": "رُصدت من الفضاء في 30 كانون الأول 2025، قرب مصبّ نهر أبو علي. لا يكفي اللون لنعرف ما الذي في المياه."
+  },
+  "made": "2025-12-30T15:00:00Z",
+  "image": "https://eye.tripolilabs.com/data/alerts/sea-2025-12-30.jpg"
+ }
+]

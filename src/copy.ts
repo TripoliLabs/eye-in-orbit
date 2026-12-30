@@ -115,6 +115,16 @@ export const en = {
       flame: (p: string) => `Possible small fire near ${p}`,
     },
   },
+  alerts: {
+    title: 'Get told when something happens',
+    text: 'We send a message when there is brown water in the sea, when a satellite sees what may be a fire, and the day before heavy rain. Usually a few a month, sometimes none.',
+    telegram: 'Follow on Telegram', email: 'Your email', join: 'Get emails', feed: 'Feed for news readers (RSS)',
+    note: 'We only use your address for these alerts. You can leave with one click.',
+    sent: 'Check your inbox. Press the button in our email and you’re in. If it isn’t there, look in spam.',
+    last: 'One more step: confirm that you want these emails.', confirm: 'Yes, send me alerts',
+    done: 'Done. You’ll hear from us when something happens.',
+    errors: { address: 'That address doesn’t look right.', busy: 'Too many people signed up just now. Try again in an hour.', old: 'This link has expired. Enter your email again.', failed: 'That didn’t work. Try again in a moment.' } as Record<string, string>,
+  },
   data: {
     title: 'Take the data', these: 'Download these numbers:',
     text: 'All of it is free to use, with no account. Please credit “Eye in orbit, TripoliLabs”. CSV opens in Excel.',
@@ -254,6 +264,16 @@ export const ar: Copy = {
       zone: (z, night) => `حرارة ${z}${night ? '، ليلًا' : ''}`, near: (p, night) => `حرارة قرب ${p}${night ? '، ليلًا' : ''}`,
       flame: (p) => `احتمال حريق صغير قرب ${p}`,
     },
+  },
+  alerts: {
+    title: 'نخبرك حين يحدث شيء',
+    text: 'نرسل رسالة حين تظهر مياه بنّية في البحر، أو حين يرصد قمر صناعي ما قد يكون حريقًا، وقبل يوم من الأمطار الغزيرة. بضع رسائل في الشهر عادةً، وأحيانًا لا شيء.',
+    telegram: 'تابعنا على تلغرام', email: 'بريدك الإلكتروني', join: 'أرسلوا لي', feed: 'رابط لقارئ الأخبار (RSS)',
+    note: 'نستخدم عنوانك لهذه التنبيهات فقط، ويمكنك إيقافها بضغطة واحدة.',
+    sent: 'أرسلنا إليك رسالة. اضغط على الزر فيها ليكتمل اشتراكك. إن لم تجدها، فابحث في البريد غير المرغوب.',
+    last: 'خطوة أخيرة: أكّد أنك تريد هذه الرسائل.', confirm: 'نعم، أريد التنبيهات',
+    done: 'تمّ. سنراسلك حين يحدث شيء.',
+    errors: { address: 'يبدو أن العنوان غير صحيح.', busy: 'اشترك عدد كبير قبل قليل. حاول بعد ساعة.', old: 'انتهت صلاحية هذا الرابط. أدخل بريدك من جديد.', failed: 'لم ينجح الأمر. حاول بعد قليل.' },
   },
   data: {
     title: 'خذ البيانات', these: 'تنزيل هذه الأرقام:',
