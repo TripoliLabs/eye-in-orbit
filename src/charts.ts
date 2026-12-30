@@ -27,7 +27,7 @@ export function columns(bars: Bar[], { height = 132, top, every = 1, ticks, pick
       return `<path class="${p.kind}" d="M${x},${y1}V${y0 + r}q0,${-r} ${r},${-r}h${width - 2 * r}q${r},0 ${r},${r}V${y1}Z"/>`;
     }).join('');
     const word = i % every === 0 ? `<text x="${x + width / 2}" y="${height - 5}" text-anchor="middle">${esc(b.label)}</text>` : '';
-    return `<g data-tip="${esc(b.tip)}" ${pick ? `data-pick="${pick}" data-id="${esc(b.id)}" tabindex="0" role="button" aria-label="${esc(b.tip)}" aria-pressed="${b.id === chosen}"` : ''}>`
+    return `<g data-tip="${esc(b.tip)}" data-v="${base}" ${pick ? `data-pick="${pick}" data-id="${esc(b.id)}" tabindex="0" role="button" aria-label="${esc(b.tip)}" aria-pressed="${b.id === chosen}"` : ''}>`
       + `<rect class="hit" x="${left + i * step}" y="0" width="${step}" height="${height - foot + 2}"/>${marks}${word}</g>`;
   }).join('');
   return `<svg class="chart" viewBox="0 0 ${W} ${height}" direction="ltr">${`<g class="axis">${lines}</g>`}${body}</svg>`;

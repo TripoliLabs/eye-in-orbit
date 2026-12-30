@@ -18,7 +18,7 @@
   -webkit-text-size-adjust: 100%;
   text-size-adjust: 100%;
 }
-* { box-sizing: border-box; margin: 0; }
+* { box-sizing: border-box; margin: 0; -webkit-tap-highlight-color: transparent; }
 [hidden] { display: none !important; }
 button, select, input { font: inherit; color: inherit; }
 button { background: none; border: 0; padding: 0; cursor: pointer; text-align: start; }
@@ -36,6 +36,9 @@ svg { display: block; }
 .shape.gained { stroke: #b6f06a; fill: rgb(182 240 106 / 0.25); }
 .shape.fresh { stroke: #6fe0ff; fill: rgb(111 224 255 / 0.35); }
 h1, h2, h3 { font-weight: 600; text-wrap: balance; }
+
+/* a press answers at once, since a finger has no hover */
+@media (hover: none) { :is(a, button, summary, .switch):active { opacity: 0.55; } }
 
 /* ---- the smallest phones ---- */
 @media (max-width: 360px) {

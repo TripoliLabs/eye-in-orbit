@@ -231,8 +231,10 @@ function start(data: Data) {
     if (moved) {
       history.replaceState(null, '', c === 'pictures' ? location.pathname : `#${c}`);
       // On a phone the words are below the map, so a new chapter starts at its first line.
-      const page = $('#page');
-      if (getComputedStyle($('#stage')).position === 'sticky' && scrollY > page.offsetTop - $('#stage').offsetHeight) scrollTo({ top: 0 });
+      // The map stays small and the chapter names stay under the thumb.
+      const stage = $('#stage');
+      const read = $('header').offsetHeight + stage.offsetHeight - parseFloat(getComputedStyle($('#tabs')).top);
+      if (onPhone() && scrollY > read) scrollTo({ top: read });
     }
   }
 
@@ -250,11 +252,14 @@ function start(data: Data) {
   };
   ground.src = file('layers/facts.png');
 
-  function tell(lon?: number, lat?: number) {
+  const onPhone = () => getComputedStyle($('#stage')).position === 'sticky';
+
+  /** Marks a place, and says what we know about it unless `quiet`. */
+  function tell(lon?: number, lat?: number, quiet = false) {
     const card = $('#card');
     const had = !!told;
     told = lon === undefined || lat === undefined ? null : [lon, lat];
-    card.hidden = !told;
+    card.hidden = !told || quiet;
     if (!told || !read) {
       if (had) draw();
       return;
@@ -272,6 +277,9 @@ function start(data: Data) {
         <dt>${esc(t.spot.night)}</dt><dd>${esc(t.spot.nightSay(v[2]))}</dd><dt>${esc(t.spot.fires)}</dt><dd>${hot}</dd></dl>
         <a href="${link}" target="_blank" rel="noopener" title="${esc(t.spot.waybackNote)}">${esc(t.spot.wayback)}</a>`;
     }
+    // On a phone the card covers half the map: it goes to the half without the finger.
+    const [sky, gone] = [$('.sky').offsetHeight, Math.max(0, -$('#stage').getBoundingClientRect().top)];
+    card.classList.toggle('high', onPhone() && view.height(told[1]) + gone / 2 > (sky + gone) / 2);
     draw();
   }
   view.onTap = (lon, lat) => tell(lon, lat);
@@ -327,6 +335,7 @@ function start(data: Data) {
     cover: () => { state.pair = [spring2018, spring]; view.go(35.8375, 34.4565, 6); },
   };
   document.addEventListener('click', (e) => {
+    if (e.timeStamp - touched < 700 && (e.target as Element).closest('.chart')) return; // the finger already chose, below
     const el = (e.target as Element).closest<HTMLElement>('[data-open],[data-moment],[data-pick],[data-fly],[data-spot],[data-zoom]');
     if (el) act(el);
   });
@@ -338,7 +347,7 @@ function start(data: Data) {
     if (d.pick === 'sea') { const i = index(d.id!); state.one = i >= 0 ? i : near(d.id!, 100); draw(); today(); }
     if (d.pick === 'fires') { state.year = state.year === d.id ? '' : d.id!; write(true); draw(); }
     if (d.fly) { const p = meta.places.find((q) => q.id === d.fly)!; fly(p.lon, p.lat, 3.5); }
-    if (d.spot) { const s = spots.spots[Number(d.spot)]; fly(s.lon, s.lat, 4); tell(s.lon, s.lat); }
+    if (d.spot) { const s = spots.spots[Number(d.spot)]; fly(s.lon, s.lat, 4); tell(s.lon, s.lat, onPhone()); }
   }
   document.addEventListener('keydown', (e) => {
     const el = e.target as HTMLElement;
@@ -363,7 +372,11 @@ function start(data: Data) {
   // One note that follows the pointer over any chart.
   const tip = $('#tip');
   const over = (e: Event) => {
-    const el = (e.target as Element).closest?.('[data-tip]');
+    if (e.timeStamp - touched < 700 && (e.target as Element).closest?.('.chart')) return;
+    hint((e.target as Element).closest?.('[data-tip]') ?? null);
+  };
+  const hint = (el: Element | null) => {
+    document.querySelectorAll('.chart .at').forEach((g) => g !== el && g.classList.remove('at'));
     tip.hidden = !el;
     if (!el) return;
     tip.textContent = el.getAttribute('data-tip');
@@ -372,10 +385,37 @@ function start(data: Data) {
     tip.style.left = `${Math.min(innerWidth - half, Math.max(half, box.left + box.width / 2))}px`;
     tip.style.top = `${box.top - 6}px`;
   };
+  // A finger is wider than a bar. It gets the tallest bar near it, and can slide along the chart.
+  let touched = -1e4;
+  const aim = (chart: Element, x: number) => {
+    const bars = [...chart.querySelectorAll<SVGGElement>('[data-tip]')];
+    const box = chart.getBoundingClientRect();
+    const hit = bars[0]?.querySelector('.hit');
+    if (!hit) return null;
+    const [from, wide] = [Number(hit.getAttribute('x')), Number(hit.getAttribute('width'))];
+    const at = Math.min(bars.length - 1, Math.max(0, Math.floor((((x - box.left) / box.width) * 360 - from) / wide)));
+    const reach = wide < 8 ? Math.ceil(8 / wide) : 0;
+    return bars.slice(Math.max(0, at - reach), at + reach + 1).reduce((a, b) => (Number(b.dataset.v ?? 0) > Number(a.dataset.v ?? 0) ? b : a), bars[at]);
+  };
+  const finger = (e: PointerEvent) => {
+    const chart = e.pointerType === 'mouse' ? null : (e.target as Element).closest?.('.chart');
+    if (!chart) return;
+    touched = e.timeStamp;
+    const el = aim(chart, e.clientX);
+    if (e.type === 'pointerup' && el?.dataset.pick) act(el);
+    else if (el) { el.classList.add('at'); hint(el); }
+  };
+  for (const kind of ['pointerdown', 'pointermove', 'pointerup'] as const) document.addEventListener(kind, finger);
   document.addEventListener('pointerover', over);
   document.addEventListener('focusin', over);
   addEventListener('scroll', () => { tip.hidden = true; }, { passive: true, capture: true });
   addEventListener('hashchange', () => { const c = location.hash.slice(1) as Chapter; if (CHAPTERS.includes(c)) open(c); });
+
+  // On phones the map shrinks while you read, and stays centred. Browsers that can't do that in CSS get it here.
+  if (!CSS.supports('animation-timeline: scroll()')) {
+    const sink = () => $('#stage').style.setProperty('--off', `${Math.max(0, -$('#stage').getBoundingClientRect().top)}px`);
+    addEventListener('scroll', sink, { passive: true });
+  }
 
   const asked = location.hash.slice(1) as Chapter;
   open(CHAPTERS.includes(asked) ? asked : 'pictures', false);

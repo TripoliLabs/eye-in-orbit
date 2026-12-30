@@ -23,6 +23,10 @@ export class Strip {
       const mark = document.createElement('span');
       mark.innerHTML = `<b>${y.slice(0, 2)}</b>${y.slice(2)}`;
       mark.style.left = `${(i / pictures.length) * 100}%`;
+      // 2017 has only a few pictures, so on a phone its neighbour has no room
+      const before = years.lastElementChild as HTMLElement | null;
+      if (before && i / pictures.length - Number(before.dataset.at) < 0.05) mark.className = 'tight';
+      mark.dataset.at = String(i / pictures.length);
       years.append(mark);
     });
     this.grips = words.map((word) => {

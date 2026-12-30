@@ -86,13 +86,13 @@ for (const [lang, width, height] of [['', 1366, 700], ['ar/', 390, 844]]) {
   await settle(400);
   check('a bar opens its day', (await page.locator('#today').innerText()) !== said, await page.locator('#today').innerText());
   await page.locator('#tab-fires').click();
-  const dots = await page.locator('.pin.fire').count();
+  const dots = await page.locator('.dots').getAttribute('data-fire').then(Number);
   await page.locator('[data-pick=fires]').nth(10).focus();
   await page.keyboard.press('Enter');
-  const fewer = await page.locator('.pin.fire').count();
+  const fewer = await page.locator('.dots').getAttribute('data-fire').then(Number);
   check('a year shows only its own fires', fewer > 0 && fewer < dots, `${dots} -> ${fewer}`);
   await page.locator('[data-small]').check();
-  check('small fires appear', (await page.locator('.pin.flame').count()) > 0);
+  check('small fires appear', Number(await page.locator('.dots').getAttribute('data-flame')) > 0);
   await page.locator('#tab-night').click();
   await settle(400);
   await page.locator('[data-night="1"]').selectOption('2024');
@@ -109,7 +109,7 @@ for (const [lang, width, height] of [['', 1366, 700], ['ar/', 390, 844]]) {
   await page.locator('#tab-air').click();
   check('eight suggested places', (await page.locator('.pin.spot').count()) === 8);
   await page.locator('[data-spot="0"]').click();
-  check('a suggested place opens its card', await page.locator('#card dl').isVisible());
+  check(lang ? 'a suggested place is marked, and no card covers it on a phone' : 'a suggested place opens its card', (await page.locator('.pin.told').count()) === 1 && (await page.locator('#card dl').isVisible()) === !lang);
 
   // playing
   await page.locator('#tab-pictures').click();

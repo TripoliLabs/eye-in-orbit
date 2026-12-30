@@ -56,6 +56,7 @@ python3 scripts/send.py --show <id>             # what an alert looks like, with
 uv run pytest                               # the rules and the results
 pnpm build && pnpm preview &                # then:
 node scripts/try.mjs                        # uses the site like a person would
+node scripts/touch.mjs                      # the same with fingers, on a slow phone
 node scripts/shots.mjs phone,ar-laptop      # takes pictures of it
 ```
 

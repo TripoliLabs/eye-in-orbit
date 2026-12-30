@@ -3,7 +3,7 @@
 name: Update and publish
 on:
   schedule:
-    - cron: '20 14 * * *' # the morning pictures are usually out by then
+    - cron: '10 16 * * *' # UTC. The satellite passes at 8:30, and 96% of its pictures are out by 16:00 (measured June to December 2026)
   push:
     branches: [main]
     paths-ignore: ['**.md', LICENSE]

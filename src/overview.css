@@ -1,4 +1,4 @@
-:root { --gutter: clamp(1.15rem, 4.5vw, 5rem); }
+:root { --gutter: max(clamp(1.15rem, 4.5vw, 5rem), env(safe-area-inset-left), env(safe-area-inset-right)); }
 body { font-size: clamp(1rem, 0.85rem + 0.3vw, 1.25rem); }
 h1 { font-size: clamp(2.2rem, 1.1rem + 3.6vw, 5rem); line-height: 1.04; letter-spacing: -0.03em; }
 h2 { font-size: 1.35em; line-height: 1.25; }
@@ -6,7 +6,7 @@ h3 { font-size: 1em; }
 [lang='ar'] h1 { letter-spacing: 0; line-height: 1.28; }
 .wait { padding: 3rem var(--gutter); }
 .go { display: inline-block; padding: 0.8em 1.5em; border-radius: 99px; background: var(--orange); color: var(--ink); font-weight: 600; text-decoration: none; line-height: 1.2; }
-.go:hover { box-shadow: 0 0 0 0.3em color-mix(in srgb, var(--orange) 35%, transparent); }
+@media (hover: hover) { .go:hover { box-shadow: 0 0 0 0.3em color-mix(in srgb, var(--orange) 35%, transparent); } }
 
 /* a window cut out of the big picture */
 .look { position: relative; display: block; overflow: hidden; background: var(--night); }
@@ -26,7 +26,7 @@ h3 { font-size: 1em; }
 .top header { display: flex; justify-content: space-between; align-items: center; gap: 1rem; padding: 1.4rem var(--gutter); }
 .top nav { display: flex; gap: clamp(1rem, 2.5vw, 2.25rem); font-weight: 500; }
 .top nav a { padding: 0.5rem 0; text-decoration: none; }
-.top nav a:hover { text-decoration: underline; text-decoration-thickness: 2px; }
+@media (hover: hover) { .top nav a:hover { text-decoration: underline; text-decoration-thickness: 2px; } }
 .hello { margin-block: auto clamp(1.5rem, 5vh, 4rem); margin-left: var(--gutter); margin-right: auto; width: min(38rem, 100% - 2 * var(--gutter)); }
 .hello p { margin: 1.3rem 0 1.9rem; max-width: 30em; }
 .when { position: absolute; right: var(--gutter); bottom: 1.1rem; font-size: 0.85rem; text-shadow: 0 0 6px #000; }
@@ -40,7 +40,7 @@ main { padding: clamp(2.5rem, 6vw, 5.5rem) var(--gutter); }
 .parts :is(.sea > a > .look, .nights) { height: clamp(15rem, 31vw, 34rem); }
 .parts a > .look { height: clamp(13rem, 19vw, 21rem); }
 .parts h2 { margin-top: 0.9rem; text-decoration: underline; text-decoration-thickness: 2px; text-decoration-color: var(--orange); text-underline-offset: 0.28em; }
-.parts a:hover h2 { text-decoration-thickness: 4px; }
+@media (hover: hover) { .parts a:hover h2 { text-decoration-thickness: 4px; } }
 .parts p { margin-top: 0.45rem; max-width: 32em; }
 .nights { display: grid; grid-auto-flow: column; grid-auto-columns: 1fr; gap: 3px; direction: ltr; }
 .night { position: relative; display: block; }
@@ -58,7 +58,7 @@ main { padding: clamp(2.5rem, 6vw, 5.5rem) var(--gutter); }
 .alerts h2 { font-size: clamp(1.9rem, 1.2rem + 2vw, 3.2rem); line-height: 1.15; max-width: 14em; }
 .alerts h2 + p { margin-top: 1rem; max-width: 34em; }
 .alerts .go { border: 0; background: var(--ink); color: #fff; font: inherit; font-weight: 600; line-height: 1.2; cursor: pointer; white-space: nowrap; }
-.alerts .go:hover { box-shadow: 0 0 0 0.3em color-mix(in srgb, var(--ink) 25%, transparent); }
+@media (hover: hover) { .alerts .go:hover { box-shadow: 0 0 0 0.3em color-mix(in srgb, var(--ink) 25%, transparent); } }
 .alerts .go:disabled { opacity: 0.6; }
 .alerts form { margin-top: 1.5rem; }
 .ask { display: flex; gap: 0.5rem; }
@@ -75,7 +75,7 @@ main { padding: clamp(2.5rem, 6vw, 5.5rem) var(--gutter); }
 .data > div p { margin-top: 1.3rem; max-width: 26em; }
 .size, .rows { color: #c3d0d8; font-size: 0.9em; }
 .size { margin-inline-start: 0.6rem; }
-.more a { margin-inline-end: 1.4rem; }
+.more a { display: inline-block; margin-inline-end: 1.4rem; }
 .data ul { list-style: none; padding: 0; }
 .data li { display: grid; grid-template-columns: minmax(0, 1fr) 5.5em 8.5em; gap: 0.2rem 1.2rem; align-items: baseline; padding: 0.85rem 0; border-top: 1px solid rgb(255 255 255 / 0.22); }
 .data li p { color: #c3d0d8; font-size: 0.9em; }
@@ -108,4 +108,12 @@ footer { padding: 1.6rem var(--gutter); display: flex; flex-wrap: wrap; justify-
   .data li { grid-template-columns: minmax(0, 1fr) auto; } .data li > div { grid-column: 1 / 3; }
   .rows { order: 2; }
   .lately li { grid-template-columns: 7em 1fr; }
+}
+/* phones held sideways */
+@media (max-height: 480px) and (min-width: 560px) {
+  .top header { padding-block: 0.8rem; }
+  .top > .look::after { background: linear-gradient(90deg, var(--night) 9%, transparent 40%), linear-gradient(rgb(7 22 33 / 0.6), rgb(7 22 33 / 0.3) 25%, rgb(7 22 33 / 0.82) 50%); }
+  .top h1 { font-size: 2.1rem; }
+  .hello { margin-bottom: 2.9rem; } .hello p { margin: 0.7rem 0 1rem; }
+  .when { bottom: 0.7rem; }
 }

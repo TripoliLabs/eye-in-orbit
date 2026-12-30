@@ -21,6 +21,9 @@ export class View {
   private shown: Side[] = [{}, {}];
   private shapes = document.createElementNS(SVG, 'svg');
   private pins = document.createElement('div');
+  /** Fires are drawn, not placed as elements: there are hundreds, and a phone must move them all at once. */
+  private dots = document.createElement('canvas');
+  private fires: { x: number; y: number; kind: string; r: number }[] = [];
   private handle = document.createElement('button');
   private tags = [0, 1].map(() => {
     const el = document.createElement('span');
@@ -33,6 +36,11 @@ export class View {
   private marks: { el: HTMLElement; x: number; y: number; w?: number; h?: number }[] = [];
   private touches = new Map<number, { x: number; y: number }>();
   private travelled = 0;
+  private start = { x: 0, y: 0 };
+  private trail: { x: number; y: number; t: number }[] = [];
+  private tap = 0;
+  private tapped = 0;
+  private busy = [false, false];
   private frame = 0;
   private flight = 0;
   private wanted: { lon: number; lat: number; k: number } | null = null;
@@ -48,6 +56,7 @@ export class View {
     this.shapes.classList.add('shapes');
     this.world.append(...this.sides, this.shapes);
     this.pins.className = 'pins';
+    this.dots.className = 'dots';
     this.handle.className = 'handle';
     this.handle.type = 'button';
     this.handle.setAttribute('role', 'slider');
@@ -58,7 +67,7 @@ export class View {
     el.tabIndex = 0;
     el.setAttribute('role', 'application');
     el.setAttribute('aria-label', words.map);
-    el.append(this.world, this.pins, ...this.tags, this.handle);
+    el.append(this.world, this.dots, this.pins, ...this.tags, this.handle);
     this.listen();
     new ResizeObserver(() => this.resize()).observe(el);
     this.resize();
@@ -80,20 +89,7 @@ export class View {
   private fill(i: number, side: Side) {
     const old = this.shown[i];
     this.shown[i] = side;
-    if (side.picture !== old.picture && side.picture) {
-      const img = new Image();
-      img.alt = '';
-      img.draggable = false;
-      img.className = 'picture';
-      img.src = side.picture;
-      // The old picture stays until the new one is ready, so nothing flashes.
-      img.decode().catch(() => {}).then(() => {
-        if (this.shown[i].picture !== side.picture) return;
-        this.sides[i].querySelectorAll('.picture').forEach((p) => p.remove());
-        this.sides[i].prepend(img);
-        this.el.classList.add('ready');
-      });
-    }
+    if (side.picture !== old.picture && side.picture) this.load(i);
     if (side.veil?.url !== old.veil?.url) {
       const before = [...this.sides[i].querySelectorAll('.veil')];
       if (!side.veil) return before.forEach((v) => v.remove());
@@ -115,6 +111,29 @@ export class View {
     }
   }
 
+  /** One picture at a time. Sliding over ten years then loads the few it can show, not every one it passes. */
+  private load(i: number) {
+    const url = this.shown[i].picture;
+    if (this.busy[i] || !url) return;
+    this.busy[i] = true;
+    const img = new Image();
+    img.alt = '';
+    img.draggable = false;
+    img.className = 'picture';
+    img.src = url;
+    // The old picture stays until the new one is ready, so nothing flashes.
+    img.decode().then(() => true, () => false).then((good) => {
+      this.busy[i] = false;
+      const still = this.shown[i].picture === url;
+      if (good || still) {
+        this.sides[i].querySelectorAll('.picture').forEach((p) => p.remove());
+        this.sides[i].prepend(img);
+        this.el.classList.add('ready');
+      }
+      if (!still) this.load(i);
+    });
+  }
+
   areas(list: Area[]) {
     this.shapes.replaceChildren(...list.map(({ shape, kind }) => {
       const path = document.createElementNS(SVG, 'path');
@@ -125,10 +144,12 @@ export class View {
   }
 
   pin(list: Mark[]) {
-    this.marks = list.map((m) => {
+    const drawn = (m: Mark) => m.kind === 'fire' || m.kind === 'flame';
+    this.fires = list.filter(drawn).map((m) => { const [x, y] = this.at(m.lon, m.lat); return { x, y, kind: m.kind, r: (m.size ?? 9) / 2 }; });
+    for (const kind of ['fire', 'flame']) this.dots.dataset[kind] = String(this.fires.filter((f) => f.kind === kind).length);
+    this.marks = list.filter((m) => !drawn(m)).map((m) => {
       const el = document.createElement(m.onPick ? 'button' : 'span');
       el.className = `pin ${m.kind}`;
-      if (m.size) el.style.setProperty('--size', `${m.size}px`);
       if (m.text) el.textContent = m.text;
       if (m.title) {
         el.title = m.title;
@@ -189,6 +210,9 @@ export class View {
     this.draw();
   }
 
+  /** How far down a latitude is on the map now, in pixels. */
+  height(lat: number) { return this.y + this.at(0, lat)[1] * this.k; }
+
   zoom(by: number, cx = this.el.clientWidth / 2, cy = this.el.clientHeight / 2) {
     cancelAnimationFrame(this.flight);
     this.wanted = null;
@@ -209,6 +233,7 @@ export class View {
       this.handle.setAttribute('aria-valuenow', String(Math.round(this.split * 100)));
       this.el.style.setProperty('--near', String(clamp((this.k / this.least - 1) / 2, 0, 1)));
       for (const m of this.marks) m.el.style.transform = `translate(${this.x + m.x * this.k}px,${this.y + m.y * this.k}px)`;
+      this.paint();
       // Names that would run into a number or an earlier name wait until there is room.
       const taken: number[][] = [];
       for (const m of [...this.marks].sort((a, b) => Number(!!a.el.classList.contains('label')) - Number(!!b.el.classList.contains('label')))) {
@@ -221,8 +246,70 @@ export class View {
     });
   }
 
+  private paint() {
+    const pen = this.dots.getContext('2d')!;
+    const { clientWidth: w, clientHeight: h } = this.el;
+    const sharp = Math.min(3, devicePixelRatio || 1);
+    if (this.dots.width !== Math.round(w * sharp) || this.dots.height !== Math.round(h * sharp)) [this.dots.width, this.dots.height] = [Math.round(w * sharp), Math.round(h * sharp)];
+    else pen.clearRect(0, 0, this.dots.width, this.dots.height);
+    if (!this.fires.length) return;
+    for (const f of this.fires) {
+      const x = this.x + f.x * this.k, y = this.y + f.y * this.k;
+      if (x < -20 || y < -20 || x > w + 20 || y > h + 20) continue;
+      const stamp = this.stamp(f.kind, f.r, sharp);
+      pen.drawImage(stamp, Math.round(x * sharp - stamp.width / 2), Math.round(y * sharp - stamp.height / 2));
+    }
+  }
+
+  private stamps = new Map<string, HTMLCanvasElement>();
+  /** Each size of dot is drawn once and then copied, which is much less work. */
+  private stamp(kind: string, r: number, sharp: number) {
+    const id = `${kind} ${r} ${sharp}`;
+    const known = this.stamps.get(id);
+    if (known) return known;
+    const el = document.createElement('canvas');
+    el.width = el.height = Math.ceil((r * 2 + 4) * sharp);
+    const pen = el.getContext('2d')!;
+    pen.scale(sharp, sharp);
+    const c = el.width / sharp / 2;
+    if (kind === 'fire') {
+      pen.arc(c, c, r, 0, 7);
+      pen.fillStyle = 'rgb(255 92 40 / 0.42)';
+      pen.fill();
+      pen.strokeStyle = 'rgb(255 214 170 / 0.55)';
+    } else {
+      pen.rect(c - 3.5, c - 3.5, 7, 7);
+      pen.lineWidth = 2;
+      pen.strokeStyle = '#ffe08a';
+    }
+    pen.stroke();
+    this.stamps.set(id, el);
+    return el;
+  }
+
+  /** After a flick the map glides on and slows down, as people expect on a phone. */
+  private glide() {
+    const now = performance.now();
+    const old = this.trail.find((p) => now - p.t < 90);
+    const end = this.trail[this.trail.length - 1];
+    if (!old || end.t - old.t < 8 || matchMedia('(prefers-reduced-motion: reduce)').matches) return;
+    let [vx, vy] = [(end.x - old.x) / (end.t - old.t), (end.y - old.y) / (end.t - old.t)];
+    let last = now;
+    const step = (t: number) => {
+      const dt = Math.min(40, Math.max(0, t - last));
+      last = t;
+      this.set(this.x + vx * dt, this.y + vy * dt, this.k);
+      const slow = Math.exp(-dt / 260);
+      [vx, vy] = [vx * slow, vy * slow];
+      if (Math.hypot(vx, vy) > 0.02) this.flight = requestAnimationFrame(step);
+    };
+    if (Math.hypot(vx, vy) > 0.15) this.flight = requestAnimationFrame(step);
+  }
+
   private listen() {
     const el = this.el;
+    // a finger is never as still as a mouse
+    const slack = (e: PointerEvent) => (e.pointerType === 'mouse' ? 4 : 11);
     const place = (e: PointerEvent) => {
       const box = el.getBoundingClientRect();
       return { x: e.clientX - box.left, y: e.clientY - box.top };
@@ -231,7 +318,7 @@ export class View {
       if ((e.target as Element).closest('button, a')) return;
       el.setPointerCapture(e.pointerId);
       this.touches.set(e.pointerId, place(e));
-      if (this.touches.size === 1) this.travelled = 0;
+      if (this.touches.size === 1) [this.travelled, this.start, this.trail] = [0, place(e), []];
       cancelAnimationFrame(this.flight);
       el.classList.add('held');
     });
@@ -239,26 +326,39 @@ export class View {
       const before = this.touches.get(e.pointerId);
       if (!before) return;
       const now = place(e);
-      this.travelled += Math.hypot(now.x - before.x, now.y - before.y);
       if (this.touches.size === 1) {
-        if (this.travelled < 4) return;
+        this.travelled = Math.max(this.travelled, Math.hypot(now.x - this.start.x, now.y - this.start.y));
+        if (this.travelled < slack(e)) return void this.touches.set(e.pointerId, now);
         this.wanted = null;
+        this.trail.push({ ...now, t: performance.now() });
+        if (this.trail.length > 12) this.trail.shift();
         this.set(this.x + now.x - before.x, this.y + now.y - before.y, this.k);
       } else {
         const other = [...this.touches].find(([id]) => id !== e.pointerId)![1];
         const by = Math.hypot(now.x - other.x, now.y - other.y) / Math.max(1, Math.hypot(before.x - other.x, before.y - other.y));
         this.zoom(by, (now.x + other.x) / 2, (now.y + other.y) / 2);
         this.set(this.x + (now.x - before.x) / 2, this.y + (now.y - before.y) / 2, this.k);
-        this.travelled = 99;
+        [this.travelled, this.trail] = [99, []];
       }
       this.touches.set(e.pointerId, now);
     });
     const lift = (e: PointerEvent) => {
       if (!this.touches.delete(e.pointerId)) return;
       if (!this.touches.size) el.classList.remove('held');
-      if (e.type === 'pointerup' && !this.touches.size && this.travelled < 4) {
-        const { x, y } = place(e);
-        this.onTap(...this.back((x - this.x) / this.k, (y - this.y) / this.k));
+      if (e.type !== 'pointerup' || this.touches.size) return;
+      if (this.travelled >= slack(e)) return this.glide();
+      const { x, y } = place(e);
+      const tell = () => this.onTap(...this.back((x - this.x) / this.k, (y - this.y) / this.k));
+      if (e.pointerType === 'mouse') return tell();
+      // Two quick taps zoom in. One tap waits a moment, to see if a second one follows.
+      clearTimeout(this.tap);
+      if (e.timeStamp - this.tapped < 300) {
+        this.tapped = 0;
+        const to = this.back((x - this.x) / this.k, (y - this.y) / this.k);
+        this.go(...to, (this.k / this.least) * 2);
+      } else {
+        this.tapped = e.timeStamp;
+        this.tap = window.setTimeout(tell, 230);
       }
     };
     el.addEventListener('pointerup', lift);
